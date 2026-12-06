@@ -50,4 +50,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-07 | Exact growth-rule comparison | [Probe 07](PROBE-07.md) separates fixed-size instability from growth. A local homogeneous-neighbourhood rule sharply improves persistence under random attempts and permits relative motion during growth, but frequent reversals still destroy most pairs. |
 
+| 2026-12-07 | Exact matched encounter | [Probe 08](PROBE-08.md) finds direct footprint exchange and width swaps between two compact pairs across a short gap. A local snapshot can also offer overlapping candidates; neither finding establishes a species label. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
