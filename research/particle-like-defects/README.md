@@ -40,4 +40,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-06 | Exact finite result | [Probe 02](PROBE-02.md) shows that four-run redistribution can shrink a short patch, but did not improve uninterrupted localisation in either tested geometry. The matched control can generate a new short patch. |
 
+| 2026-12-07 | Exact local obstruction and almost-sure loss | [Probe 03](PROBE-03.md) pairs narrowing slots with widening slots and proves the original four-run kink almost surely leaves the short-width class. Matching successful moves gives the same jump kernel at fixed size, not the same timing during growth. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
