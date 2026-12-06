@@ -71,7 +71,7 @@ Original code is available under MIT. Original research notes, documentation and
 
 Every Markdown note, retained PDF and Lean proof file on the default branch is indexed below. The [code](code/README.md) and [data](data/README.md) guides cover supporting files.
 
-[Project guides and foundations](#project-guides-and-foundations) · [Formal results and Lean proofs](#formal-results-and-lean-proofs) · [Hamiltonian cycles and binary/three-colour growth](#hamiltonian-cycles-and-binarythree-colour-growth) · [Wheeler growth, entropy, and reproduction](#wheeler-growth-entropy-and-reproduction) · [MICRO growth, observers, and Julstce](#micro-growth-observers-and-julstce) · [Reversal rules, winding, and holonomy](#reversal-rules-winding-and-holonomy) · [Dimensions and geometry](#dimensions-and-geometry) · [Quantum comparisons and signed graphs](#quantum-comparisons-and-signed-graphs) · [Amplitudes, ordering, and collinear colour](#amplitudes-ordering-and-collinear-colour) · [Collatz](#collatz) · [Wieferich primes and modular cycles](#wieferich-primes-and-modular-cycles) · [Source documents, related work, and archives](#source-documents-related-work-and-archives) · [Recovered sources and MICRO–OPW](#recovered-sources-and-microopw)
+[Project guides and foundations](#project-guides-and-foundations) · [Formal results and Lean proofs](#formal-results-and-lean-proofs) · [Hamiltonian cycles and binary/three-colour growth](#hamiltonian-cycles-and-binarythree-colour-growth) · [Wheeler growth, entropy, and reproduction](#wheeler-growth-entropy-and-reproduction) · [MICRO growth, observers, and Julstce](#micro-growth-observers-and-julstce) · [Reversal rules, winding, and holonomy](#reversal-rules-winding-and-holonomy) · [Particle-like defects](#particle-like-defects) · [Dimensions and geometry](#dimensions-and-geometry) · [Quantum comparisons and signed graphs](#quantum-comparisons-and-signed-graphs) · [Amplitudes, ordering, and collinear colour](#amplitudes-ordering-and-collinear-colour) · [Collatz](#collatz) · [Wieferich primes and modular cycles](#wieferich-primes-and-modular-cycles) · [Source documents, related work, and archives](#source-documents-related-work-and-archives) · [Recovered sources and MICRO–OPW](#recovered-sources-and-microopw)
 
 ### Project guides and foundations
 
@@ -437,6 +437,10 @@ Every Markdown note, retained PDF and Lean proof file on the default branch is i
 - [Guide](probes/reversals/tagged-controller-05/README.md)
 
 </details>
+
+### Particle-like defects
+
+- [Research log and proposed probe](research/particle-like-defects/README.md): test whether a locally readable boundary stays localised and moves through growth. QED and QCD are comparisons, not identifications.
 
 ### Dimensions and geometry
 
