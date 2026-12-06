@@ -18,7 +18,7 @@ Start here when returning to EHF or handing the research to someone else. The [m
 
 ## Parallel research thread: particle-like defects
 
-The [particle-like defects research log](research/particle-like-defects/README.md) starts from the Wheeler mobile boundary pair. [Probe 01](research/particle-like-defects/PROBE-01.md) reproduces motion but finds that uniform insertion broadens the short one-run even when the wall count is conserved. The next check is a matched four-run comparison, where reversals can redistribute sites between distinct runs of the same colour.
+The [particle-like defects research log](research/particle-like-defects/README.md) starts from the Wheeler mobile boundary pair. [Probe 01](research/particle-like-defects/PROBE-01.md) reproduces motion but finds that uniform insertion broadens the short one-run even when the wall count is conserved. [Probe 02](research/particle-like-defects/PROBE-02.md) finds that four-run redistribution can shrink a short patch but did not improve uninterrupted localisation in either matched comparison. A short patch can also form in an initially unseeded control. Next: compare at matched counts of successful reversals and test whether local geometry favours narrowing without protecting a labelled run.
 
 ## Parallel research thread: clocks
 
