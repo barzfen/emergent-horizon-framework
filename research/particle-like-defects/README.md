@@ -42,4 +42,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-07 | Exact local obstruction and almost-sure loss | [Probe 03](PROBE-03.md) pairs narrowing slots with widening slots and proves the original four-run kink almost surely leaves the short-width class. Matching successful moves gives the same jump kernel at fixed size, not the same timing during growth. |
 
+| 2026-12-07 | Exact transport witness and finite growth result | [Probe 04](PROBE-04.md) moves a unique compact six-run pair two sites relative to the background. Its probability of remaining compact through doubling is only 0.54% with one random attempt per insertion. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
