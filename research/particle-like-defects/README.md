@@ -1,0 +1,38 @@
+# Particle-like defects
+
+**Status: exploratory.** This is a research log for localised, mobile patterns in EHF growth and reversal models. It is not a model of electrons or quarks.
+
+## Working question
+
+Can the same short, label-independent signature travel through a growing configuration, stay distinguishable from the background, and withstand ordinary allowed updates without a rule that protects it by name? Think of a kink moving along a ring, not a literal knot. An abstract cycle has no embedding or crossing data; all bare unlabelled cycles of the same size are isomorphic. The candidate must live in additional structure that is explicitly part of the model.
+
+## Starting evidence
+
+| Prior result | What it does and does not give us |
+| --- | --- |
+| [WHEELER-16](../../probes/wheeler/WHEELER-16.md) | Nonzero winding forces some nontrivial local structure, but does not force it to concentrate in one place. |
+| [WHEELER-17](../../probes/wheeler/WHEELER-17.md) | The existing MICRO constraint allows many zero-cost configurations; it does not select a locked background. |
+| [WHEELER-23](../../probes/wheeler/WHEELER-23.md) and [WHEELER-24](../../probes/wheeler/WHEELER-24.md) | The mobile binary boundary pair is a starting benchmark. Its fixed-size kinetic gap closes diffusively as the ring grows in size, and binding alone did not remove that soft mode. Neither result establishes a relativistic mass or a growing, trackable defect. |
+| [Julstce](../../probes/micro/julstce/README.md) | The choice of readout can hide or reveal history. A final-shape memory signal is not by itself evidence for a local travelling object. |
+
+## First probe: follow the moving boundary
+
+1. Start with the Wheeler binary ring and its short mobile boundary pair. Reproduce the fixed-size benchmark first. Write down the full state, insertion and reversal rules, and their sampling probabilities before looking at outcomes.
+2. Fix a neighbourhood radius that does not grow with ring size. Track a recognisable motif using only local windows and their adjacency across updates, up to rotation and reflection. Keep vertex ancestry, if recorded for scoring, hidden from the tracker. Record ambiguous matches and losses rather than forcing a continuation.
+3. Apply unprotected growth and reversals. Compare growth only, reversal only and combined dynamics. Include both an unseeded control and a control matched on size, colour totals and wall count with the short motif absent, where possible.
+4. Report width, displacement relative to the background, survival, and false matches as size increases. A conserved wall count with growing width is a negative result for localisation. A durable signature that never moves relative to its surroundings is a negative result for mobility. If the controls produce equally convincing tracks, the readout does not establish persistence of the seed.
+
+Only after that should we test a signed quantity accounting for creation and annihilation, or ask whether separating two endpoints increases a cost derived from the dynamics. A cost added specifically to produce binding is a control, not evidence that EHF generates confinement.
+
+## Physics comparisons, not identifications
+
+- **QED comparison:** An independently mobile defect with a conserved sign would motivate a charge analogy. It would not establish electric charge without a defined coupling and a derived response, and it would not establish the electron's spin or statistics. A mirror image is not automatically an antiparticle.
+- **QCD comparison:** Endpoints that can travel as a composite but become harder to separate would motivate a confinement analogy. Three labels are not the SU(3) gauge structure of QCD, and QCD colour charge is not electric charge. See [CERN's Standard Model overview](https://home.cern/science/physics/standard-model/) and the [Particle Data Group QCD review](https://pdg.lbl.gov/2024/reviews/rpp2024-rev-qcd.pdf).
+
+## Progress log
+
+| Date (Brisbane) | Evidence status | Entry |
+| --- | --- | --- |
+| 2026-12-06 | Scope and proposed test | Prioritised a mobile, locally readable defect over a literal knot. Identified the Wheeler boundary pair as a benchmark. No new particle probe has been run. |
+
+Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
