@@ -1,6 +1,6 @@
 # EHF research handover
 
-Last updated 6 December 2026 (Australia/Brisbane).
+Last updated 7 December 2026 (Australia/Brisbane).
 
 Start here when returning to EHF or handing the research to someone else. The [main index](README.md#full-research-index) locates individual notes, the [status page](STATUS.md) records the wider programme assessment, and the [roadmap](ROADMAP.md) describes its longer-term goals.
 
@@ -18,7 +18,7 @@ Start here when returning to EHF or handing the research to someone else. The [m
 
 ## Parallel research thread: particle-like defects
 
-The [particle-like defects research log](research/particle-like-defects/README.md) starts from the Wheeler mobile boundary pair. [Probe 01](research/particle-like-defects/PROBE-01.md) reproduces motion but finds that uniform insertion broadens the short one-run even when the wall count is conserved. [Probe 02](research/particle-like-defects/PROBE-02.md) finds that four-run redistribution can shrink a short patch but did not improve uninterrupted localisation in either matched comparison. A short patch can also form in an initially unseeded control. Next: compare at matched counts of successful reversals and test whether local geometry favours narrowing without protecting a labelled run.
+The [particle-like defects research log](research/particle-like-defects/README.md) starts from the Wheeler mobile boundary pair. [Probe 01](research/particle-like-defects/PROBE-01.md) reproduces motion but finds that uniform insertion broadens the short one-run even when the wall count is conserved. [Probe 02](research/particle-like-defects/PROBE-02.md) finds that four-run redistribution can shrink a short patch but did not improve uninterrupted localisation in either matched comparison. A short patch can also form in an initially unseeded control. [Probe 03](research/particle-like-defects/PROBE-03.md) proves almost-sure first loss of uninterrupted shortness in this four-run model and identifies identical successful-move kernels at fixed size. Next: test collective local signatures in larger run sectors rather than tuning the same scheduler.
 
 ## Parallel research thread: clocks
 
