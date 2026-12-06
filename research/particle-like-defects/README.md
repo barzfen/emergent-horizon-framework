@@ -44,4 +44,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-07 | Exact transport witness and finite growth result | [Probe 04](PROBE-04.md) moves a unique compact six-run pair two sites relative to the background. Its probability of remaining compact through doubling is only 0.54% with one random attempt per insertion. |
 
+| 2026-12-07 | Effective-model control | [Probe 05](PROBE-05.md) binds a positional mode on an expanding grid with an imposed centre and coherent hopping. The classical equilibrium spreads and the uncoupled internal survival is unchanged. No atomic shell derived. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
