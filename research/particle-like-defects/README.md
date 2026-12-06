@@ -46,4 +46,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-07 | Effective-model control | [Probe 05](PROBE-05.md) binds a positional mode on an expanding grid with an imposed centre and coherent hopping. The classical equilibrium spreads and the uncoupled internal survival is unchanged. No atomic shell derived. |
 
+| 2026-12-07 | Finite coupled-field result | [Probe 06](PROBE-06.md) lets a centre affect all occupied sites. It biases local reversals and improves compactness through doubling, but more than 98% of seeded trials still lose uninterrupted compactness. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
