@@ -18,7 +18,7 @@ Start here when returning to EHF or handing the research to someone else. The [m
 
 ## Parallel research thread: particle-like defects
 
-The [particle-like defects research log](research/particle-like-defects/README.md) starts from the Wheeler mobile boundary pair. The proposed next check is whether a fixed-size local readout can track a moving, localised motif through growth without tagged vertices or special protection. No new particle result is claimed.
+The [particle-like defects research log](research/particle-like-defects/README.md) starts from the Wheeler mobile boundary pair. [Probe 01](research/particle-like-defects/PROBE-01.md) reproduces motion but finds that uniform insertion broadens the short one-run even when the wall count is conserved. The next check is a matched four-run comparison, where reversals can redistribute sites between distinct runs of the same colour.
 
 ## Parallel research thread: clocks
 
