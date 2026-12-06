@@ -48,4 +48,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-07 | Finite coupled-field result | [Probe 06](PROBE-06.md) lets a centre affect all occupied sites. It biases local reversals and improves compactness through doubling, but more than 98% of seeded trials still lose uninterrupted compactness. |
 
+| 2026-12-07 | Exact growth-rule comparison | [Probe 07](PROBE-07.md) separates fixed-size instability from growth. A local homogeneous-neighbourhood rule sharply improves persistence under random attempts and permits relative motion during growth, but frequent reversals still destroy most pairs. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
