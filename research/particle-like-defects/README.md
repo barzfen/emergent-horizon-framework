@@ -17,6 +17,8 @@ Can the same short, label-independent signature travel through a growing configu
 
 ## First probe: follow the moving boundary
 
+[Probe 01 results](PROBE-01.md): the two-run benchmark moves, but the short one-run widens under continued growth. Tracking among multiple candidates remains open.
+
 1. Start with the Wheeler binary ring and its short mobile boundary pair. Reproduce the fixed-size benchmark first. Write down the full state, insertion and reversal rules, and their sampling probabilities before looking at outcomes.
 2. Fix a neighbourhood radius that does not grow with ring size. Track a recognisable motif using only local windows and their adjacency across updates, up to rotation and reflection. Keep vertex ancestry, if recorded for scoring, hidden from the tracker. Record ambiguous matches and losses rather than forcing a continuation.
 3. Apply unprotected growth and reversals. Compare growth only, reversal only and combined dynamics. Include both an unseeded control and a control matched on size, colour totals and wall count with the short motif absent, where possible.
@@ -33,6 +35,7 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | Date (Brisbane) | Evidence status | Entry |
 | --- | --- | --- |
-| 2026-12-06 | Scope and proposed test | Prioritised a mobile, locally readable defect over a literal knot. Identified the Wheeler boundary pair as a benchmark. No new particle probe has been run. |
+| 2026-12-06 | Scope | Prioritised a mobile, locally readable defect over a literal knot. |
+| 2026-12-06 | Exact result; negative for persistent localisation in this model | [Probe 01](PROBE-01.md) reproduces boundary motion. The two walls survive, but the probability of a short one-run falls to zero. Next: matched four-run controls. |
 
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
