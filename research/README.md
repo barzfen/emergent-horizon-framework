@@ -10,6 +10,7 @@ Topic-oriented working notes belong here. Current/high-value themes include:
 - information and unitarity;
 - superdeterminism/Bell feasibility audits;
 - Hamilton-history topology;
+- [particle-like defects](particle-like-defects/README.md): localised, mobile patterns that might survive growth without protected labels;
 - emergent mathematics;
 - Yang–Mills exploratory programme.
 
