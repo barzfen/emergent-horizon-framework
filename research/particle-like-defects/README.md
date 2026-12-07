@@ -64,4 +64,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-07 | Exact stretch-and-release test | [Probe 14](PROBE-14.md) finds recovery without simple undo, but recovery depends on the neighbouring run and does not show robust self-stabilisation. |
 
+| 2026-12-07 | Label-blind stabilisation test | [Probe 15](PROBE-15.md) finds that a short-range wall attraction improves compact survival without preventing transport, but does not improve repair after stretching on the two larger rings. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
