@@ -4,7 +4,7 @@
 
 ## Kink transport and retention
 
-Sweep n=35–45 (primes 37, 41, 43; odd composite controls 35, 39, 45; six even sizes). For each n use the same twenty balanced compact triples from [Probe 18](PROBE-18.md). Vary **only** the length of the distant one-run, so the triple and both exterior zero gaps start unchanged. This deliberately changes the colour totals; it is an exterior-geometry sweep rather than an attempt to vary n independently of all run lengths. Compare four-only, four plus selective slides, and four plus unrestricted five, at the same 24-successful-move clock and Probe 18's short-range attraction weights and 25% length mix.
+Sweep n=35–45 (primes 37, 41, 43; odd composite controls 35, 39, 45; five even sizes). For each n use the same twenty balanced compact triples from [Probe 18](PROBE-18.md). Vary **only** the length of the distant one-run, so the triple and both exterior zero gaps start unchanged. This deliberately changes the colour totals; it is an exterior-geometry sweep rather than an attempt to vary n independently of all run lengths. Compare four-only, four plus selective slides, and four plus unrestricted five, at the same 24-successful-move clock and Probe 18's short-range attraction weights and 25% length mix.
 
 | n | Four only mobile (of 20) | With slides | With unrestricted five |
 | ---: | ---: | ---: | ---: |
