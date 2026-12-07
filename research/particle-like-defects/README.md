@@ -56,4 +56,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-07 | Exact reduced-readout test | [Probe 10](PROBE-10.md) tracks both clean preparations from pooled 7- or 10-site oriented windows. Sparse full-ring views can lose identity; the near successful-move clock has a parity safeguard. |
 
+| 2026-12-07 | Exact fixed-detector test | [Probe 11](PROBE-11.md) needs 25 contiguous sites to guarantee complete tracking with holds. Four observed sites can hide an exactly aligned role swap for the far pair. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
