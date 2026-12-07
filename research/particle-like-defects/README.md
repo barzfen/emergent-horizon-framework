@@ -74,4 +74,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-07 | Prime-size and return-phase comparison | [Probe 19](PROBE-19.md) finds a genuine cyclic coverage effect, but attributes the apparent prime-size mobility change to the placement of the extra site. |
 
+| 2026-12-07 | Selective flip and absolute-motion control | [Probe 20](PROBE-20.md) opens all previously stuck layouts using two five-site motifs, but the last twelve require the exterior block to move along the way. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
