@@ -60,4 +60,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-07 | Exact two-detector comparison | [Probe 12](PROBE-12.md) reduces tracking coverage from 25 contiguous sites to 22 split across two windows, or 19 scattered sites, under the attempted clock. |
 
+| 2026-12-07 | Growing encounter experiment | [Probe 13](PROBE-13.md) finds a clean width exchange and re-separation during growth, but only 122 of 100,000 near attempts survive the encounter through doubling under homogeneous insertion. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
