@@ -66,4 +66,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-07 | Label-blind stabilisation test | [Probe 15](PROBE-15.md) finds that a short-range wall attraction improves compact survival without preventing transport, but does not improve repair after stretching on the two larger rings. |
 
+| 2026-12-07 | Shape sweep and growth test | [Probe 16](PROBE-16.md) finds improved compactness in all 60 tested preparations, but the best growth survival is below 0.07% and 18 fixed preparations cannot translate compactly. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
