@@ -70,4 +70,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-07 | Five-site reversal test | [Probe 17](PROBE-17.md) opens compact transport in all 18 previously blocked layouts, but generally reduces persistence for layouts that already moved. |
 
+| 2026-12-07 | Selective five-site reversal test | [Probe 18](PROBE-18.md) finds that slides free six of 18 stuck layouts and improve average persistence, while the other five-site moves free all 18 at a much steeper stability cost. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
