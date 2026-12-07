@@ -82,4 +82,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-07 | Held-out short-horizon survival test | [Probe 23](PROBE-23.md) finds four-tick survival strongly predicts which same-width kink lasts longer across held-out shapes. |
 
+| 2026-12-07 | Screened compact transport | [Probe 24](PROBE-24.md) finds a growing kink moving against an unchanged background, with a strict joint rate near 0.012% for the best candidate. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
