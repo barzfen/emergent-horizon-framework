@@ -52,4 +52,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-07 | Exact matched encounter | [Probe 08](PROBE-08.md) finds direct footprint exchange and width swaps between two compact pairs across a short gap. A local snapshot can also offer overlapping candidates; neither finding establishes a species label. |
 
+| 2026-12-07 | Exact readout obstruction and control | [Probe 09](PROBE-09.md) shows that clean encounters can exchange roles without changing the whole unmarked snapshot. Complete oriented movies resolve the lifted state in these two preparations; movies that identify mirror frames can be ambiguous. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
