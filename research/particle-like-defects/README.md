@@ -62,4 +62,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-07 | Growing encounter experiment | [Probe 13](PROBE-13.md) finds a clean width exchange and re-separation during growth, but only 122 of 100,000 near attempts survive the encounter through doubling under homogeneous insertion. |
 
+| 2026-12-07 | Exact stretch-and-release test | [Probe 14](PROBE-14.md) finds recovery without simple undo, but recovery depends on the neighbouring run and does not show robust self-stabilisation. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
