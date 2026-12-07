@@ -78,4 +78,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-07 | Growing transport with site ancestry | [Probe 21](PROBE-21.md) verifies a compact kink moving during doubling while the reference returns to its original sites, but finds low survival and a strong shape tradeoff. |
 
+| 2026-12-07 | Survival mechanism and equal-width controls | [Probe 22](PROBE-22.md) separates initial and later move effects and shows that narrower configurations can have poorer survival prospects. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
