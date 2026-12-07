@@ -58,4 +58,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-07 | Exact fixed-detector test | [Probe 11](PROBE-11.md) needs 25 contiguous sites to guarantee complete tracking with holds. Four observed sites can hide an exactly aligned role swap for the far pair. |
 
+| 2026-12-07 | Exact two-detector comparison | [Probe 12](PROBE-12.md) reduces tracking coverage from 25 contiguous sites to 22 split across two windows, or 19 scattered sites, under the attempted clock. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
