@@ -76,4 +76,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-07 | Selective flip and absolute-motion control | [Probe 20](PROBE-20.md) opens all previously stuck layouts using two five-site motifs, but the last twelve require the exterior block to move along the way. |
 
+| 2026-12-07 | Growing transport with site ancestry | [Probe 21](PROBE-21.md) verifies a compact kink moving during doubling while the reference returns to its original sites, but finds low survival and a strong shape tradeoff. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
