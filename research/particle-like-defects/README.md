@@ -84,4 +84,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-07 | Screened compact transport | [Probe 24](PROBE-24.md) finds a growing kink moving against an unchanged background, with a strict joint rate near 0.012% for the best candidate. |
 
+| 2026-12-08 | Exact single-reversal recovery test | [Probe 25](PROBE-25.md) finds that a five-site reversal can leave width unchanged while sharply reducing recovery compared with a widening reversal. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
