@@ -90,4 +90,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-08 | Second-kink activation and copying control | [Probe 27](PROBE-27.md) rules out duplicate disjoint same-kind kinks in six runs and finds activation, but not supported copying, in eight. |
 
+| 2026-12-08 | Independent local clocks and second-kink activation | [Probe 28](PROBE-28.md) removes the immediate seed effect but finds a small delayed near effect and a direct short-bridge channel even without a compact seed. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
