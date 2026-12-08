@@ -88,4 +88,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-08 | Unconditioned repeated motion and repair | [Probe 26](PROBE-26.md) confirms multiple compact move–deform–recover cycles with a site-label-blind tracker, but few remain compact at 48 ticks. |
 
+| 2026-12-08 | Second-kink activation and copying control | [Probe 27](PROBE-27.md) rules out duplicate disjoint same-kind kinks in six runs and finds activation, but not supported copying, in eight. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
