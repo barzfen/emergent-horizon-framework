@@ -1,6 +1,6 @@
 # EHF research handover
 
-Last updated 28 November 2026 (Australia/Brisbane).
+Last updated 7 December 2026 (Australia/Brisbane).
 
 Start here when returning to EHF or handing the research to someone else. The [main index](README.md#full-research-index) locates individual notes, the [status page](STATUS.md) records the wider programme assessment, and the [roadmap](ROADMAP.md) describes its longer-term goals.
 
@@ -15,6 +15,10 @@ Start here when returning to EHF or handing the research to someone else. The [m
 **Where the physics connection stands.** The memory theorem concerns classical growth under an explicit sampling rule. The signed reversal probes demonstrate interference in a supplied coherent walk. Connecting either result to physical dynamics requires a derivation of the preparation, moves and readout in a specified physical system. The higher-multiplicity collinear colour result is a separate physics-facing thread with an open attribution question.
 
 **Keep this page current.** When a result changes, update its evidence level, link the proof or reproduction, record the next unresolved check and update the date above. Put individual run logs in the relevant probe.
+
+## Parallel research thread: particle-like defects
+
+The [particle-like defects research log](research/particle-like-defects/README.md) starts from the Wheeler mobile boundary pair. [Probe 01](research/particle-like-defects/PROBE-01.md) reproduces motion but finds that uniform insertion broadens the short one-run even when the wall count is conserved. [Probe 02](research/particle-like-defects/PROBE-02.md) finds that four-run redistribution can shrink a short patch but did not improve uninterrupted localisation in either matched comparison. A short patch can also form in an initially unseeded control. [Probe 03](research/particle-like-defects/PROBE-03.md) proves almost-sure first loss of uninterrupted shortness in this four-run model and identifies identical successful-move kernels at fixed size. [Probe 04](research/particle-like-defects/PROBE-04.md) constructs relative motion of a compact pair in a six-run ring; exact survival through doubling stays below 1% for all three tested schedulers. [Probe 05](research/particle-like-defects/PROBE-05.md) distinguishes positional binding in a supplied coherent centre model from survival under the internal ring rules. [Probe 06](research/particle-like-defects/PROBE-06.md) explicitly couples a shared centre to local reversals: compactness improves modestly but still usually fails. [Probe 07](research/particle-like-defects/PROBE-07.md) tests background growth separately: homogeneous-neighbourhood insertions improve retention under one attempt per tick, but fixed-size reversals can still eliminate compactness. [Probe 08](research/particle-like-defects/PROBE-08.md) compares two-pair encounters with near and far gaps. The pairs can trade width or swap footprints, and overlapping candidates make identity ambiguous. [Probe 09](research/particle-like-defects/PROBE-09.md) proves a full unmarked snapshot cannot supply a persistent distinguishing type in the two clean encounter components. Framewise orientation can restore tracking in the tested complete movies. Next: measure which local or downsampled readouts retain tracking; keep QPU work on hold.
 
 ## Parallel research thread: clocks
 

@@ -1,0 +1,56 @@
+{
+  "completed": 186256,
+  "legacy": 353,
+  "hitTrials": 223,
+  "signatureHitTrials": 3,
+  "chordWindowTrials": 0,
+  "checkpoints": 152,
+  "distinctStates": 150,
+  "signatureStates": 3,
+  "routeStates": 19,
+  "routeStatesWithin24": 17,
+  "cutoffCount": 0,
+  "passed": 0,
+  "signaturePassed": 0,
+  "top": [
+    {
+      "trial": 1006490,
+      "from": 25,
+      "to": 47,
+      "kind": "shape-only",
+      "p24": 0.000227651686025218,
+      "shortest": 10
+    },
+    {
+      "trial": 1178838,
+      "from": 109,
+      "to": 125,
+      "kind": "shape-only",
+      "p24": 0.00006359567808738894,
+      "shortest": 10
+    },
+    {
+      "trial": 1073145,
+      "from": 75,
+      "to": 99,
+      "kind": "shape-only",
+      "p24": 0.00006359567808738894,
+      "shortest": 10
+    }
+  ],
+  "signatureCasesWithRoute": 0,
+  "forwardCrossCheck": [
+    {
+      "trial": 1006490,
+      "p24": 0.000227651686025218
+    },
+    {
+      "trial": 1178838,
+      "p24": 0.00006359567808738895
+    },
+    {
+      "trial": 1073145,
+      "p24": 0.00006359567808738895
+    }
+  ]
+}
