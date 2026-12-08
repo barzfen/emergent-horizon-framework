@@ -2,6 +2,8 @@
 
 **Animation:** [A kink that travels (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-04-a-kink-that-travels.mp4).
 
+https://github.com/user-attachments/assets/a87d04b7-199f-4731-8d77-0c2f011b1ad7
+
 **Status:** Exact transport witness and finite survival calculation, plus a seeded Monte Carlo control. The object here is a bounded six-run motif, not a physical particle or a bound state in a derived energy model.
 
 ## Readout and matched control
