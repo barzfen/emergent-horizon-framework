@@ -86,4 +86,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-08 | Exact single-reversal recovery test | [Probe 25](PROBE-25.md) finds that a five-site reversal can leave width unchanged while sharply reducing recovery compared with a widening reversal. |
 
+| 2026-12-08 | Unconditioned repeated motion and repair | [Probe 26](PROBE-26.md) confirms multiple compact move–deform–recover cycles with a site-label-blind tracker, but few remain compact at 48 ticks. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
