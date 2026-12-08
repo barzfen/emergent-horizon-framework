@@ -96,4 +96,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-08 | Directional local stabilisation without banning moves | [Probe 30](PROBE-30.md) substantially increases verified compact transport at 48 ticks, but does not preserve mobility for every survivor or layout. |
 
+| 2026-12-08 | Closed-loop test for static graph multiplicity | [Probe 31](PROBE-31.md) rules out an equilibrium multiplicity explanation for the exact directional kernel, without ruling out a dynamically generated bias. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
