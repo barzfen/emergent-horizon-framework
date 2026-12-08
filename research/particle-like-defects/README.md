@@ -92,4 +92,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-08 | Independent local clocks and second-kink activation | [Probe 28](PROBE-28.md) removes the immediate seed effect but finds a small delayed near effect and a direct short-bridge channel even without a compact seed. |
 
+| 2026-12-08 | First losses after verified transport | [Probe 29](PROBE-29.md) finds that a four-site reversal adding two sites to the middle gap is the leading compactness failure for the mobile layouts. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
