@@ -2,6 +2,8 @@
 
 **Status: exploratory.** This is a research log for localised, mobile patterns in EHF growth and reversal models. It is not a model of electrons or quarks.
 
+The fixed-ring watcher work is paused after [Probe 35](PROBE-35.md): compact motion is possible, but the benchmark did not find reliable repetition.
+
 ## Working question
 
 Can the same short, label-independent signature travel through a growing configuration, stay distinguishable from the background, and withstand ordinary allowed updates without a rule that protects it by name? Think of a kink moving along a ring, not a literal knot. An abstract cycle has no embedding or crossing data; all bare unlabelled cycles of the same size are isomorphic. The candidate must live in additional structure that is explicitly part of the model.
@@ -103,5 +105,7 @@ Only after that should we test a signed quantity accounting for creation and ann
 | 2026-12-08 | Matched hidden-chord repair forecast | [Probe 33](PROBE-33.md) finds unequal repair odds behind identical colours and equal move counts; the fraction of narrowing moves predicts much of the difference. |
 
 | 2026-12-08 | Naturally grown, matched repair forecasts | [Probe 34](PROBE-34.md) finds the narrowing-move fraction predicts separated repair odds on genuinely growing histories, without an added bias. |
+
+| 2026-12-08 | Fixed-host repeatability benchmark and closeout | [Probe 35](PROBE-35.md) finds that compact translation is possible but no fresh checkpoint meets the 1% repeatability bar. |
 
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
