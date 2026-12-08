@@ -1,5 +1,7 @@
 # Defect probe 34: does the chord clue transfer to growing histories?
 
+**Animation:** [Same ring, different way back (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-34-same-ring-different-way-back.mp4).
+
 **Status:** Out-of-preparation Monte Carlo validation of the one-step chord readouts from [Probe 33](PROBE-33.md). No added move weights. Reproduce with `node probe34.js`.
 
 ## Protocol

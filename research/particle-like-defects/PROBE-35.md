@@ -1,5 +1,7 @@
 # Defect probe 35: can a compact move repeat?
 
+**Animation:** [The kink moves, the anchors stay (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-35-the-kink-moves-the-anchors-stay.mp4). This companion clip replays watcher trial 184334 from the original run, not the fresh benchmark below. It shows a single compact translation.
+
 **Result:** Compact translation is possible on the fixed 36-site ring, but none of the sampled endpoints repeated it reliably under the ordinary rules. This closes out this watcher configuration, not the question of whether other EHF dynamics can sustain transport.
 
 ## Why we ran this

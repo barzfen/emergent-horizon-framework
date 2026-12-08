@@ -1,5 +1,7 @@
 # Defect probe 26: repeat transport and repair without ancestry in the readout
 
+**Animation:** [The kink does it twice (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-26-the-kink-does-it-twice.mp4).
+
 **Status:** Unconditioned Monte Carlo under the classical six-run rules of [Probe 24](PROBE-24.md). There are repeatable trajectories, but no evidence here for robust or indefinite localisation. Run `node probe26.js` for the full seeded results and checks.
 
 ## Protocol

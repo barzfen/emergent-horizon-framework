@@ -1,5 +1,7 @@
 # Defect probe 30: downweight the gap stretch without stopping travel
 
+**Animation:** [Slow the stretch, leave the repair (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-30-slow-the-stretch-leave-the-repair.mp4).
+
 **Status:** Causal comparison of explicitly altered local move laws within the classical toy model. 85,000 independent unconditioned starts per arm; run `node probe30.js`. Nothing in the intervention uses defect identity, ancestry, or its scoring cutoff.
 
 ## Intervention

@@ -1,5 +1,7 @@
 # Defect probe 12: two windows see more with fewer sites
 
+**Animation:** [One site makes the difference (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-12-one-site-makes-the-difference.mp4).
+
 **Status:** Exact finite readout optimization on the same fixed 28-site clean-sector preparations as [Probe 11](PROBE-11.md). No growth, noise or quantum hardware.
 
 ## Test

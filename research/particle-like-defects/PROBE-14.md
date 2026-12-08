@@ -1,5 +1,7 @@
 # Defect probe 14: does a stretched kink spring back?
 
+**Animation:** [Same stretch, two outcomes (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-14-same-stretch-two-outcomes.mp4).
+
 **Status:** Exact finite-state, finite-horizon first passage in the six-run classical model. No growth or quantum hardware during this test.
 
 ## Test

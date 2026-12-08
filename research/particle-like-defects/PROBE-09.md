@@ -1,5 +1,7 @@
 # Defect probe 09: a snapshot can lose kink identity; some movies do too
 
+**Animation:** [Same movie, different histories (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-09-same-movie-different-histories.mp4).
+
 **Status:** Exact reachability and observation test for the two fixed-ring preparations in [Probe 08](PROBE-08.md). No quantum model or hardware run is involved.
 
 ## What is tracked

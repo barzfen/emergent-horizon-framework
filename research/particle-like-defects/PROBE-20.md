@@ -1,5 +1,7 @@
 # Defect probe 20: one more five-site flip restores access, but the background matters
 
+**Animation:** [What actually moved? (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-20-what-actually-moved.mp4).
+
 **Status:** Exact finite reachability and deterministic probability propagation on fixed rings. Same 60 layouts at each size as [Probe 18](PROBE-18.md). No growth or quantum hardware.
 
 ## Rule and controls

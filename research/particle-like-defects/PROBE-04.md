@@ -1,5 +1,7 @@
 # Defect probe 04: a compact pair can move, but rarely survives growth
 
+**Animation:** [A kink that travels (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-04-a-kink-that-travels.mp4).
+
 **Status:** Exact transport witness and finite survival calculation, plus a seeded Monte Carlo control. The object here is a bounded six-run motif, not a physical particle or a bound state in a derived energy model.
 
 ## Readout and matched control

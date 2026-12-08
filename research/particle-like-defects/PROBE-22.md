@@ -1,5 +1,7 @@
 # Defect probe 22: the same move rule changes different routes through shape space
 
+**Animation:** [Same width, different futures (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-22-same-width-different-futures.mp4).
+
 **Status:** Deterministic finite-state decomposition of [Probe 21](PROBE-21.md)'s 36→72 growth experiment. This is a survival analysis, not a new motion or ancestry measurement. No quantum hardware.
 
 ## Setup

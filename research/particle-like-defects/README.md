@@ -4,6 +4,8 @@
 
 The fixed-ring watcher work is paused after [Probe 35](PROBE-35.md): compact motion is possible, but the benchmark did not find reliable repetition.
 
+**Animations:** [Download all 22 clips from the GitHub release](https://github.com/barzfen/emergent-horizon-framework/releases/tag/particle-defect-animations-v1). Each clip is also linked from its corresponding probe.
+
 ## Working question
 
 Can the same short, label-independent signature travel through a growing configuration, stay distinguishable from the background, and withstand ordinary allowed updates without a rule that protects it by name? Think of a kink moving along a ring, not a literal knot. An abstract cycle has no embedding or crossing data; all bare unlabelled cycles of the same size are isomorphic. The candidate must live in additional structure that is explicitly part of the model.

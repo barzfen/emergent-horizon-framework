@@ -1,5 +1,7 @@
 # Defect probe 29: which moves end compact travel?
 
+**Animation:** [The flip that opens the gap (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-29-the-flip-that-opens-the-gap.mp4).
+
 **Status:** First-exit analysis under [Probe 26](PROBE-26.md)'s ordinary move law, plus finite exhaustive enumeration. Reproduce with `node probe29.js`.
 
 ## Protocol

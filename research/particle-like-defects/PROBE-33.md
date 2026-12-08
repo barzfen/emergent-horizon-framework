@@ -1,5 +1,7 @@
 # Defect probe 33: same stretched colours, different repair odds
 
+**Animation:** [Same colours, different repair odds (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-33-same-colours-different-repair-odds.mp4).
+
 **Status:** Exact finite-horizon forecasts on matched binary observations in the frozen-host model of [Probe 32](PROBE-32.md). Run `node probe33.js`. This tests hidden connectivity as a predictor, not autonomous stabilisation during growth.
 
 ## Match visible state and history length

@@ -1,5 +1,7 @@
 # Defect probe 23: a short look ahead predicts persistence better than width
 
+**Animation:** [Same width, different survival (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-23-same-width-different-survival.mp4).
+
 **Status:** Deterministic finite-state survival probabilities and cross-validated prediction comparisons, following [Probe 22](PROBE-22.md). No motion, readout, or quantum-hardware claim.
 
 ## Target and held-out test

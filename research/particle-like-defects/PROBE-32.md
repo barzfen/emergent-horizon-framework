@@ -1,5 +1,7 @@
 # Defect probe 32: legal chord pairs and hidden vertex order
 
+**Animation:** [Same colours, two moves missing (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-32-same-colours-two-moves-missing.mp4).
+
 **Status:** Graph-based control following [Probe 31](PROBE-31.md), not a derivation from a uniquely specified EHF substrate. Run `node probe32.js`.
 
 ## Move generator

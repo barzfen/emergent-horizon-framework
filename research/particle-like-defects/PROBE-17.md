@@ -1,5 +1,7 @@
 # Defect probe 17: one longer reversal opens the stuck components
 
+**Animation:** [Same kink, one extra site (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-17-same-kink-one-extra-site.mp4).
+
 **Status:** Exact finite reachability plus deterministic finite-state probability propagation on the 36-site rings in [Probe 16](PROBE-16.md). No growth, scattering or quantum hardware.
 
 ## Extension

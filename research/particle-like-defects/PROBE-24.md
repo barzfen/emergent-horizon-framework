@@ -1,5 +1,7 @@
 # Defect probe 24: screen for kinks that move and stay compact
 
+**Animation:** [The kink moves, the reference stays (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-24-the-kink-moves-the-reference-stays.mp4).
+
 **Status:** Deterministic survival probabilities, conditioned motion estimates, and literal site-ancestry replays. Same classical selective-move model as [Probe 23](PROBE-23.md); no quantum hardware.
 
 ## Screen and harder test

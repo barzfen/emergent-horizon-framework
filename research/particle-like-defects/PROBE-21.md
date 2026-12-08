@@ -1,5 +1,7 @@
 # Defect probe 21: selective moves during growth, with a separate motion readout
 
+**Animation:** [A kink moves as the ring grows (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-21-a-kink-moves-as-the-ring-grows.mp4).
+
 **Status:** Deterministic finite-state survival probabilities, conditional Monte Carlo motion estimates, and an exact growing transport witness. No quantum hardware.
 
 ## Protocol and readout
