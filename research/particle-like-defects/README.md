@@ -94,4 +94,6 @@ Only after that should we test a signed quantity accounting for creation and ann
 
 | 2026-12-08 | First losses after verified transport | [Probe 29](PROBE-29.md) finds that a four-site reversal adding two sites to the middle gap is the leading compactness failure for the mobile layouts. |
 
+| 2026-12-08 | Directional local stabilisation without banning moves | [Probe 30](PROBE-30.md) substantially increases verified compact transport at 48 ticks, but does not preserve mobility for every survivor or layout. |
+
 Add one row per result, including null results. Link the rules, reproduction code and outputs; state what the readout actually distinguishes and what remains open.
