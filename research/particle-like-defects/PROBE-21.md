@@ -2,6 +2,8 @@
 
 **Animation:** [A kink moves as the ring grows (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-21-a-kink-moves-as-the-ring-grows.mp4).
 
+https://github.com/user-attachments/assets/2b71b35c-170b-44a9-abf9-a5c149f7db11
+
 **Status:** Deterministic finite-state survival probabilities, conditional Monte Carlo motion estimates, and an exact growing transport witness. No quantum hardware.
 
 ## Protocol and readout

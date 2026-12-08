@@ -2,6 +2,8 @@
 
 **Animation:** [One site makes the difference (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-12-one-site-makes-the-difference.mp4).
 
+https://github.com/user-attachments/assets/8ff79a96-32e5-488a-92e7-de9a7eaa4e42
+
 **Status:** Exact finite readout optimization on the same fixed 28-site clean-sector preparations as [Probe 11](PROBE-11.md). No growth, noise or quantum hardware.
 
 ## Test

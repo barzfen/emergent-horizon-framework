@@ -2,6 +2,8 @@
 
 **Animation:** [Slow the stretch, leave the repair (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-30-slow-the-stretch-leave-the-repair.mp4).
 
+https://github.com/user-attachments/assets/d2e8664a-7414-4761-a2db-67b62355271f
+
 **Status:** Causal comparison of explicitly altered local move laws within the classical toy model. 85,000 independent unconditioned starts per arm; run `node probe30.js`. Nothing in the intervention uses defect identity, ancestry, or its scoring cutoff.
 
 ## Intervention

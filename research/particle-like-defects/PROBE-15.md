@@ -2,6 +2,8 @@
 
 **Animation:** [Protection is not repair (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-15-protection-is-not-repair.mp4).
 
+https://github.com/user-attachments/assets/edc414e5-67fa-4cfb-a54f-41bb8f32a3cd
+
 **Status:** Deterministic finite-state probability propagation (floating point, mass checked at every step) on the fixed six-run model of [Probe 14](PROBE-14.md). No growth, physical-particle identification, or quantum hardware.
 
 ## Trial rules

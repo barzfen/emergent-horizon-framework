@@ -2,6 +2,8 @@
 
 **Animation:** [Same ring, different way back (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-34-same-ring-different-way-back.mp4).
 
+https://github.com/user-attachments/assets/37fea2af-6b02-47eb-a4b3-fe446f689896
+
 **Status:** Out-of-preparation Monte Carlo validation of the one-step chord readouts from [Probe 33](PROBE-33.md). No added move weights. Reproduce with `node probe34.js`.
 
 ## Protocol

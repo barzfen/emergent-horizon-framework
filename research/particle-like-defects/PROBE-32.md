@@ -2,6 +2,8 @@
 
 **Animation:** [Same colours, two moves missing (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-32-same-colours-two-moves-missing.mp4).
 
+https://github.com/user-attachments/assets/2178cb72-797c-4ce9-97d4-791e845360a2
+
 **Status:** Graph-based control following [Probe 31](PROBE-31.md), not a derivation from a uniquely specified EHF substrate. Run `node probe32.js`.
 
 ## Move generator

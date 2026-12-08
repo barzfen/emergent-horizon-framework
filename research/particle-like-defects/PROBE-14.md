@@ -2,6 +2,8 @@
 
 **Animation:** [Same stretch, two outcomes (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-14-same-stretch-two-outcomes.mp4).
 
+https://github.com/user-attachments/assets/3b80d933-9d13-4f09-868b-dc76ab6ea1df
+
 **Status:** Exact finite-state, finite-horizon first passage in the six-run classical model. No growth or quantum hardware during this test.
 
 ## Test

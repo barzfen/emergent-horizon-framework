@@ -2,6 +2,8 @@
 
 **Animation:** [What actually moved? (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-20-what-actually-moved.mp4).
 
+https://github.com/user-attachments/assets/99fc45ed-8c1c-4d03-8e03-4cd3c9251f81
+
 **Status:** Exact finite reachability and deterministic probability propagation on fixed rings. Same 60 layouts at each size as [Probe 18](PROBE-18.md). No growth or quantum hardware.
 
 ## Rule and controls

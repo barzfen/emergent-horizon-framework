@@ -2,6 +2,8 @@
 
 **Animation:** [The flip that opens the gap (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-29-the-flip-that-opens-the-gap.mp4).
 
+https://github.com/user-attachments/assets/07be5f75-bb7b-48fb-9c72-b41e6c38b1cb
+
 **Status:** First-exit analysis under [Probe 26](PROBE-26.md)'s ordinary move law, plus finite exhaustive enumeration. Reproduce with `node probe29.js`.
 
 ## Protocol

@@ -2,6 +2,8 @@
 
 **Animation:** [Same kink, two different pushes (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-25-same-kink-two-different-pushes.mp4).
 
+https://github.com/user-attachments/assets/5613ca2f-e04e-48f4-b069-7fd24d57d4e6
+
 **Status:** Exact finite-horizon probabilities in the classical six-run model, not evidence of a soliton or particle. Run `node probe25.js` to reproduce the [complete per-slot output](probe25.js).
 
 **Credit.** Savyaraj Deshmukh's LinkedIn post about minimal triggers between Faraday-wave states, describing work with Tobias M. Schneider at EPFL, inspired the question: *which small intervention most disrupts recovery?* This probe adapts the question, not their physical model or optimisation method. A legal reversal is an intervention, not a force or an energy measurement.

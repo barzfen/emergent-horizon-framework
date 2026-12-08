@@ -2,6 +2,8 @@
 
 **Animation:** [Same loop, different odds (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-31-same-loop-different-odds.mp4).
 
+https://github.com/user-attachments/assets/18f3864a-331d-47c9-beaf-9a3b7ab88a30
+
 **Status:** Exact closed-loop obstruction for the fixed-size [Probe 30](PROBE-30.md) rule. We have not counted chords in the underlying EHF graph or derived the quarter weight.
 
 At fixed ring size, if every microscopic route has an equally weighted reverse, raw edge multiplicities are symmetric. Visible transition probabilities can still differ because the two states have different totals of available routes. But an equilibrium, reversible coarse Markov model of that kind must have weights `m(x)>0` such that `m(x)P(x,y)=m(y)P(y,x)`. The forward/reverse probability ratios multiply to one around every loop: the state weights cancel. This likewise applies to an attempt to explain just the added rate ratios by a single state-count potential.

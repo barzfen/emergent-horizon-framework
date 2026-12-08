@@ -2,6 +2,8 @@
 
 **Animation:** [Same width, different futures (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-22-same-width-different-futures.mp4).
 
+https://github.com/user-attachments/assets/0827c789-bbac-4f08-8477-84046b7ee45d
+
 **Status:** Deterministic finite-state decomposition of [Probe 21](PROBE-21.md)'s 36→72 growth experiment. This is a survival analysis, not a new motion or ancestry measurement. No quantum hardware.
 
 ## Setup

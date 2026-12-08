@@ -2,6 +2,8 @@
 
 **Animation:** [Same width, different survival (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-23-same-width-different-survival.mp4).
 
+https://github.com/user-attachments/assets/fdc9d304-aba1-490d-9af3-39d48d6cc4af
+
 **Status:** Deterministic finite-state survival probabilities and cross-validated prediction comparisons, following [Probe 22](PROBE-22.md). No motion, readout, or quantum-hardware claim.
 
 ## Target and held-out test

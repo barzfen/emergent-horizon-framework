@@ -2,6 +2,8 @@
 
 **Animation:** [The four-site blind spot (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-11-the-four-site-blind-spot.mp4).
 
+https://github.com/user-attachments/assets/5422b86e-65fc-4e13-a9ff-e23b7cef6b80
+
 **Status:** Exact finite observation test, extending [Probe 10](PROBE-10.md). Same clean sector, fixed 28-site ring and near and far seeds. No growth or quantum hardware.
 
 ## Model and observer

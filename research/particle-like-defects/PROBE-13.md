@@ -2,6 +2,8 @@
 
 **Animation:** [A rare surviving encounter (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-13-a-rare-surviving-encounter.mp4).
 
+https://github.com/user-attachments/assets/45c73b2d-9539-43e7-a16e-2516e61c90c6
+
 **Status:** Reproducible Monte Carlo estimates (100,000 histories per row), plus a literal reversal witness. This tests a restricted classical ring model, not physical scattering.
 
 ## Setup and score

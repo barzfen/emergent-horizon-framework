@@ -2,6 +2,8 @@
 
 **Animation:** [The kink moves, the reference stays (MP4)](https://github.com/barzfen/emergent-horizon-framework/releases/download/particle-defect-animations-v1/probe-24-the-kink-moves-the-reference-stays.mp4).
 
+https://github.com/user-attachments/assets/08c8c8ba-419d-46b2-9e34-6c17bbf9de69
+
 **Status:** Deterministic survival probabilities, conditioned motion estimates, and literal site-ancestry replays. Same classical selective-move model as [Probe 23](PROBE-23.md); no quantum hardware.
 
 ## Screen and harder test
