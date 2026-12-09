@@ -18,6 +18,12 @@ This series follows what the first finite correction to the leading two-gluon co
 
 4. **With an extra soft gluon**, the first angular correction to the eikonal current reproduces the Casimir weights in isolation. Radiation from the finite hard amplitude interferes with it. The [soft-emission calculation](soft-emission.md) includes both the pair-projected result and the colour-summed radiation weight.
 
+## Open follow-up: can the near-planar colour shift reverse at eight gluons?
+
+On the exchange-symmetric equal-split tree MHV path, the planar SU(3) 27-channel share of the finite coefficient’s squared norm is one half. The [six-gluon](near-planar-sign.md) and [seven-gluon](near-planar-seven.md) sign tests motivate a search at eight gluons for a physically allowed near-planar deformation with a **negative quadratic coefficient** in that share.
+
+Record the base momenta, deformation, and coefficient for any candidate and verify its sign independently. A verified negative coefficient would refute the proposed all-multiplicity sign constraint. A search finding only nonnegative examples leaves the general question open. Check whether published subleading collinear relations already fix the sign of this full-colour projection.
+
 ## Calculations and reproduction
 
 Run the commands in this directory. Each script prints JSON that can be compared with the linked output. The six-gluon sign certificate and the angular calculations use NumPy. The other scripts use the Python standard library.
