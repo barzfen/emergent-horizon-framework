@@ -15,6 +15,10 @@ Four notes give the shortest route through the series.
 
 The combinatorial results concern reachable cycles and the histories between them. The classical controls supply rules for choosing or observing moves. The coherent controls additionally supply amplitudes, their evolution and squared-amplitude probabilities. CHSH compares the correlations between two readers who each have two measurement settings. Its classical local bound is $2$. The supplied coherent model reaches $2\sqrt{2}$. A physical clock, coherent dynamics and the Born rule remain open as reconstructions from admissible comparisons.
 
+## Follow-up: shared growth and detector settings
+
+[Shared-history Bell test](SHARED-HISTORY-BELL.md) reuses the disjoint CROSS-47 detectors. Two growth-derived settings rules change the preparation distribution but do not yield a Bell violation; a shuffled control preserves setting counts.
+
 ## Complete series
 
 ### Reversals, signals and clocks
