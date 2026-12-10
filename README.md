@@ -744,11 +744,15 @@ Every Markdown note, retained PDF and Lean proof file on the default branch is i
 ### Wieferich primes and modular cycles
 
 <details>
-<summary>Show 1 entries</summary>
+<summary>Show 2 entries</summary>
 
 **`research/wieferich/EHF-WIEF-02/`**
 
 - [Guide](research/wieferich/EHF-WIEF-02/README.md)
+
+**`research/modular-cycles/midpoint-split/`**
+
+- [Short residue windows and Shor’s halfway split](research/modular-cycles/midpoint-split/README.md)
 
 </details>
 
