@@ -17,6 +17,10 @@ Read the reports before reusing the result labels. The seven-vertex parity argum
 
 [Three-colour cycle growth, clocks and Bell tests](../../research/cbb-binary/GROWTH-CLOCKS-AND-BELL.md) continues the operational comparison on a different carrier. It traces the clock and receiver constructions, the classical apparatus-memory controls, and a Bell circuit with supplied coherent dynamics. Every probe links to its verifier.
 
+## Hardware run archive
+
+[IBM Fez hardware check: LR3 and LR2 circuit order](IBM-FEZ-HARDWARE-CHECK.md) records the physical IBM Quantum run, its available counts, and the comparison with the ideal circuit.
+
 ## Reproduce from the repository root
 
 Revisit 01 requires Python 3, NumPy and SciPy; the recorded versions are in its requirements file. Revisits 02–03 and their independent verifiers need only Python's standard library.
