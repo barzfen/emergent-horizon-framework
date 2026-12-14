@@ -1,10 +1,16 @@
 # EHF research handover
 
-Last updated 7 December 2026 (Australia/Brisbane).
+Last updated 14 December 2026 (Australia/Brisbane).
 
 Start here when returning to EHF or handing the research to someone else. The [main index](README.md#full-research-index) locates individual notes, the [status page](STATUS.md) records the wider programme assessment, and the [roadmap](ROADMAP.md) describes its longer-term goals.
 
 ## Current focus
+
+**Loops and admissible comparison.** [LOOP-01](research/foundations/comparison-to-cycle/LOOP-01.md) proves that for unanchored same/different reports, the remaining consistent reports predict a missing edge exactly when it belongs to a cycle. Verified on all 1,099 labelled simple graphs of orders 1–5. Trees support comparisons. Full edge checkability still does not imply Hamiltonicity.
+
+**Next experiment — LOOP-02.** Try to break the result on trees by changing the comparison rule. The [research sequence](research/foundations/comparison-to-cycle/README.md#research-sequence) then covers deterministic growth, sharp thresholds, sensitivity, memory, transport, defects and dimension. Keep the original triangle model as a control.
+
+## Parallel research thread: records and reversals
 
 **Records in growing systems.** The Wheeler run-growth law resolves the open long-time question in Julstce. In the reference experiment, an observer who sees only the sequence of inserted colours has a 50% chance of identifying which detector acted first. An observer who sees only the final unmarked ring has a 62.64% chance after 32 insertions, converging to about **58.3%**. The [proof and reproduction commands](#a-result-linking-wheeler-and-julstce) are below.
 

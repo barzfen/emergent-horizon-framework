@@ -117,6 +117,7 @@ Every Markdown note, retained PDF and Lean proof file on the default branch is i
 **`research/foundations/comparison-to-cycle/`**
 
 - [Guide](research/foundations/comparison-to-cycle/README.md)
+- [LOOP-01 — Can comparisons check one another?](research/foundations/comparison-to-cycle/LOOP-01.md)
 - [branch-shape-order](research/foundations/comparison-to-cycle/branch-shape-order.md)
 - [leaf-growth](research/foundations/comparison-to-cycle/leaf-growth.md)
 

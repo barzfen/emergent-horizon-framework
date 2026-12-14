@@ -6,11 +6,22 @@ Admissible comparison is the chosen primitive data of the framework. This resear
 
 | Study | Result |
 | --- | --- |
+| [LOOP-01 — Can comparisons check one another?](LOOP-01.md) | A binary report is independently predictable exactly on cycle edges. Proof and exhaustive checks through five sites. |
 | [Local swaps produce one cycle](#can-a-comparison-network-generate-a-single-cycle) | One swap per tree edge produces a single directed successor cycle. The output and the tree recover the order of intersecting swaps. |
 | [Tree shape and the order of swaps](branch-shape-order.md) | A shape-based convention resolves distinguishable branches. Exact symmetries block a choice on the individual sites, while all tie choices give one output up to tree symmetry under a fixed ranking. |
 | [Growth by one new comparison](leaf-growth.md) | An inherited schedule projects exactly. Re-ranking can force a different cycle arbitrarily far away, with a sharp logarithmic bound on the number of affected sites. |
 
-## Next questions
+## Research sequence
+
+Start with [LOOP-01](LOOP-01.md). The following are open tests. Each stage can fail independently. Record counterexamples here before extending the model.
+
+1. **LOOP-02 — Change the comparison rule.** Test strict order and non-invertible relations on trees first. Identify which assumptions allow a tree to expose inconsistency. Keep making a comparison, predicting a missing report and detecting contradictions separate.
+2. **Deterministic growth.** Start from one site. Specify how sites and edges appear without rewarding loops or tours. Check invariance under relabelling. Compare simultaneous updates, retained history and random choices. Record when symmetric choices yield inequivalent outcomes. A deterministic rule must specify how it handles ties.
+3. **Emergent Hamiltonicity.** Compare local growth and random addition with the original cycle-preserving triangle as a positive control. Track first loop, fraction of checkable edges, first spanning cycle on actual edges, loss and recovery, and legal reversal counts. Record derived successor cycles separately. For sharpness, specify an ensemble and vary edge addition rate at fixed checkpoints. Compare the 10–90% transition width relative to the midpoint across growing sizes where a monotone transition exists. One deterministic history gives a crossing, not a probability curve.
+4. **Sensitivity and observation.** Replay identical states and one-edge perturbations under the same rule. Track how differences grow before and after closure and compare full-state predictions with those from restricted observations. A single divergent outcome cannot establish chaos.
+5. **Downstream tests.** Where moves exist, measure record retention, transport and compact defect survival against matched controls. Test effective dimension separately using graph ball growth across sizes. Check whether these changes precede, coincide with or follow Hamiltonicity. Leave physical interpretation open.
+
+## Open questions from the swap studies
 
 1. Compare histories that keep established local order with rules that reconstruct it after each growth step. Work out when both descriptions can agree over repeated growth.
 2. Work out what the comparison relation can retain when the network has loops. Test whether a local rule can select merging events without already knowing global components.
