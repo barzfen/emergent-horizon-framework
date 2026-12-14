@@ -29,7 +29,7 @@ For individual notes and proofs, jump to the [full research index](#full-researc
 
 | Topic | Entry points |
 | --- | --- |
-| **Loops and comparison** | [Study guide](research/foundations/comparison-to-cycle/README.md) · [Binary baseline](research/foundations/comparison-to-cycle/LOOP-01.md) · [LOOP-02](research/foundations/comparison-to-cycle/LOOP-02.md) shows when a tree can expose a contradiction and why a triangle can still leave a comparison undecided. [LOOP-03](research/foundations/comparison-to-cycle/LOOP-03.md) separates local checks from spanning cycles during growth. |
+| **Loops and comparison** | [Study guide](research/foundations/comparison-to-cycle/README.md) · [Binary checks](research/foundations/comparison-to-cycle/LOOP-01.md) · [Tree counterexamples](research/foundations/comparison-to-cycle/LOOP-02.md) · [Deterministic growth](research/foundations/comparison-to-cycle/LOOP-03.md) · [One marker and cycle recovery](research/foundations/comparison-to-cycle/LOOP-04.md) |
 | **Hamiltonian cycles and admissible comparisons** | [HC studies](research/hamiltonian-cycle/README.md) investigate which partial routes can share a search state, with an exact attachment rule and a minimal counterexample to a degree-based comparison. |
 | **Reversal rules, transport, and holonomy** | [Reversal series](probes/reversals/README.md) · [All-length MICRO connectivity](probes/reversals/all-length-01/README.md) · [Rare reversal channels](probes/reversals/rare-channel-02/README.md) · [Orientation holonomy](probes/reversals/orientation-holonomy-13/README.md) · [Reversal event groupoid](probes/reversals/event-groupoid-14/README.md). These studies distinguish the admissible moves, their orientations, and any rates assigned to them. |
 | **Dimensions and geometry of reversal graphs** | [DIM-01–09](probes/dimensions) · [Graph distance and return probabilities](probes/dimensions/ehf-dim-01/README.md) · [Permutahedral-product chamber theorem](probes/dimensions/ehf-dim-09/README.md). The theorem describes a specified ordered parity chamber. Spectral and physical dimension are separate questions. |
@@ -121,6 +121,7 @@ Every Markdown note, retained PDF and Lean proof file on the default branch is i
 - [LOOP-01 — Can comparisons check one another?](research/foundations/comparison-to-cycle/LOOP-01.md)
 - [LOOP-02 — When can a tree contradict itself?](research/foundations/comparison-to-cycle/LOOP-02.md)
 - [LOOP-03 — Which loops survive growth?](research/foundations/comparison-to-cycle/LOOP-03.md)
+- [LOOP-04 — Can one marked site sustain a spanning cycle?](research/foundations/comparison-to-cycle/LOOP-04.md)
 - [branch-shape-order](research/foundations/comparison-to-cycle/branch-shape-order.md)
 - [leaf-growth](research/foundations/comparison-to-cycle/leaf-growth.md)
 

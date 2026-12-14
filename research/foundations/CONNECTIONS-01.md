@@ -10,6 +10,8 @@
 
 [LOOP-03](comparison-to-cycle/LOOP-03.md) separates local checks, spanning cycles and the history needed to select an attachment during growth.
 
+[LOOP-04](comparison-to-cycle/LOOP-04.md) separates the number of marked sites from how far a new attachment can reach.
+
 ## Organizing structure
 
 ```mermaid

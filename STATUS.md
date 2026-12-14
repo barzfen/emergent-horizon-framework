@@ -15,6 +15,8 @@ The recurring EHF primitive is not a particle, field, geometry, or spacetime. It
 
 **Comparison update, 14 December 2026.** [LOOP-01](research/foundations/comparison-to-cycle/LOOP-01.md) and [LOOP-02](research/foundations/comparison-to-cycle/LOOP-02.md) give proofs and finite checks. Loops are necessary for independent prediction with binary same/different reports. Other rules admit contradictory trees. [LOOP-03](research/foundations/comparison-to-cycle/LOOP-03.md) proves that bounded neighbour copying can create local cycles and permanently lose Hamiltonicity. A separate two-site history rule retains spanning cycles.
 
+[LOOP-04](research/foundations/comparison-to-cycle/LOOP-04.md) proves eventual Hamiltonicity with one marked site and distance-two attachments at a leaf. One-step attachment under the same symmetry and marker assumptions cannot recover after leaving clique growth.
+
 ### 2. Spectral structure and transport
 **Status: COMPUTATIONAL + ANALYTIC TARGET**
 
