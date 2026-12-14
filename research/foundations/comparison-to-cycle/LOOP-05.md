@@ -21,7 +21,9 @@ The verifier starts from one site. It exhausts pairs of distinct omitted extra e
 
 ## A delayed loss you can replay
 
-Use the [LOOP-04 animation](animate_loop04.py) up to birth 8, omitting 8–6. At birth 9 also omit 9–4. Site 9 still connects to 8 and 6. The old tour can still take 7–8–9–6. Site 10 joins 9 and 8. Both neighbours of 10 now have degree three. This tie leaves 11 with only its mandatory edge. Site 12 joins 11, 9 and 8, restoring a tour. The second omission changes a later degree comparison even though a tour exists right after the omission.
+[Render the delayed failure](animate_loop05.py) with Python 3, Pillow, FFmpeg with libx264 and the Inter regular and bold fonts at the paths in the script. Run `python3 research/foundations/comparison-to-cycle/animate_loop05.py` to create `EHF_LOOP05.mp4` in the working directory. It verifies each displayed tour and checks the counterfactual degrees at size ten.
+
+As in the [LOOP-04 animation](animate_loop04.py), omit 8–6 at birth 8. At birth 9 also omit 9–4. Site 9 still connects to 8 and 6. The old tour can still take 7–8–9–6. Site 10 joins 9 and 8. Both neighbours of 10 now have degree three. This tie leaves 11 with only its mandatory edge. Site 12 joins 11, 9 and 8, restoring a tour. The second omission changes a later degree comparison even though a tour exists right after the omission.
 
 ## Proof for arbitrarily many births
 
