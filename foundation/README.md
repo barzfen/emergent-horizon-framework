@@ -12,7 +12,7 @@ Planned documents:
 
 Rule: foundational documents should state mathematics first and physical interpretation separately.
 
-Related research on [comparison rules and loops](../research/foundations/comparison-to-cycle/README.md) asks when edge reports can contradict one another without an external reference. [Deterministic growth](../research/foundations/comparison-to-cycle/LOOP-03.md) examines the additional assumptions needed to select attachment sites. [One marked site](../research/foundations/comparison-to-cycle/LOOP-04.md) tests how attachment range affects cycle recovery.
+Related research on [comparison rules and loops](../research/foundations/comparison-to-cycle/README.md) asks when edge reports can contradict one another without an external reference. [Deterministic growth](../research/foundations/comparison-to-cycle/LOOP-03.md) examines the additional assumptions needed to select attachment sites. [One marked site](../research/foundations/comparison-to-cycle/LOOP-04.md) tests how attachment range affects cycle recovery. [Repeated omissions](../research/foundations/comparison-to-cycle/LOOP-05.md) isolates the role of triangle formation and the number of missing edges per birth.
 
 Completed audits:
 

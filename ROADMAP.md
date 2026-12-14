@@ -34,7 +34,7 @@ Every proposed physical interpretation should include a null model and an explic
 
 ## Immediate next work
 
-- After [LOOP-04](research/foundations/comparison-to-cycle/LOOP-04.md), test [two omissions during growth](research/foundations/comparison-to-cycle/README.md#research-sequence) before studying thresholds.
+- After [LOOP-05](research/foundations/comparison-to-cycle/LOOP-05.md), test [two simultaneous omissions after earlier damage](research/foundations/comparison-to-cycle/README.md#research-sequence) before studying thresholds.
 
 - Wheeler review corrections and WHEELER-58–63 are complete; retain the exact checks alongside subsequent probes.
 - Review [working paper v0.1](research/wheeler/paper-v0.1/README.md): complete the Nakata full-text comparison and obtain external proof review. WHEELER-63 supplies bounded D=6,8,10 scans; all-time larger-sector monotonicity remains open. Preserve the distinction between WHEELER-62’s minimal-seed theorem and WHEELER-61’s other-seed counterexample.

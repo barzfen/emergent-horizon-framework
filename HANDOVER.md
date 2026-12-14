@@ -12,9 +12,11 @@ Start here when returning to EHF or handing the research to someone else. The [m
 
 **[LOOP-03](research/foundations/comparison-to-cycle/LOOP-03.md) — deterministic growth.** Copying neighbours of degree below three gives a triangle at three sites and a clique at four. From five onwards a cut vertex permanently blocks spanning cycles for every anchor history. All edges can still become checkable again. Joining the newest two sites instead preserves a spanning cycle at every size from three.
 
-**[LOOP-04](research/foundations/comparison-to-cycle/LOOP-04.md) — one marked site.** With mandatory attachment to the latest site, one-step growth cannot recover a spanning cycle after leaving clique growth under the stated symmetry assumptions. Allowing distance-two attachments at a leaf gives a tour at three and all sizes from five. One omitted extra edge at birth six or later is repaired on the next birth. All four scripts passed.
+**[LOOP-04](research/foundations/comparison-to-cycle/LOOP-04.md) — one marked site.** With mandatory attachment to the latest site, one-step growth cannot recover a spanning cycle after leaving clique growth under the stated symmetry assumptions. Allowing distance-two attachments at a leaf gives a tour at three and all sizes from five. One omitted extra edge at birth six or later is repaired on the next birth.
 
-**Next experiment — LOOP-05.** Test two missing extra edges at varying separations, including a second omission during repair. Distinguish a permanent cut from delayed recovery. See the [research sequence](research/foundations/comparison-to-cycle/README.md#research-sequence) for later threshold and sensitivity tests.
+**[LOOP-05](research/foundations/comparison-to-cycle/LOOP-05.md) — repeated omissions.** After triangle formation, at most one missed extra edge per birth rules out consecutive losses of a spanning tour. After errors stop, tours persist by the third subsequent birth. Of 75 two-edge cases through birth 14, 20 had delayed losses and two failed permanently. The proof classifies all pairs without a time limit.
+
+**Next experiment — LOOP-06.** Allow two simultaneous omissions during a later repair after earlier damage. Test whether an alternative tour saves the repair and identify permanent cuts. See the [research sequence](research/foundations/comparison-to-cycle/README.md#research-sequence) for threshold and sensitivity tests.
 
 ## Parallel research thread: records and reversals
 

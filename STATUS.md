@@ -17,6 +17,8 @@ The recurring EHF primitive is not a particle, field, geometry, or spacetime. It
 
 [LOOP-04](research/foundations/comparison-to-cycle/LOOP-04.md) proves eventual Hamiltonicity with one marked site and distance-two attachments at a leaf. One-step attachment under the same symmetry and marker assumptions cannot recover after leaving clique growth.
 
+[LOOP-05](research/foundations/comparison-to-cycle/LOOP-05.md) proves that after triangle formation, at most one omitted extra per birth prevents consecutive tour losses. The two permanent failure pairs from a single site are classified. The result is deterministic.
+
 ### 2. Spectral structure and transport
 **Status: COMPUTATIONAL + ANALYTIC TARGET**
 

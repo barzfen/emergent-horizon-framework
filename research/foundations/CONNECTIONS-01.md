@@ -12,6 +12,8 @@
 
 [LOOP-04](comparison-to-cycle/LOOP-04.md) separates the number of marked sites from how far a new attachment can reach.
 
+[LOOP-05](comparison-to-cycle/LOOP-05.md) distinguishes sustained recovery from a tour that exists immediately after damage and disappears later.
+
 ## Organizing structure
 
 ```mermaid
