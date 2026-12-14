@@ -8,7 +8,9 @@ Start here when returning to EHF or handing the research to someone else. The [m
 
 **Loops and admissible comparison.** [LOOP-01](research/foundations/comparison-to-cycle/LOOP-01.md) proves that for unanchored same/different reports, the remaining consistent reports predict a missing edge exactly when it belongs to a cycle. Verified on all 1,099 labelled simple graphs of orders 1–5. Trees support comparisons. Full edge checkability still does not imply Hamiltonicity.
 
-**Next experiment — LOOP-02.** Try to break the result on trees by changing the comparison rule. The [research sequence](research/foundations/comparison-to-cycle/README.md#research-sequence) then covers deterministic growth, sharp thresholds, sensitivity, memory, transport, defects and dimension. Keep the original triangle model as a control.
+**[LOOP-02](research/foundations/comparison-to-cycle/LOOP-02.md) completed 14 December.** OR reports 0, 1, 0 contradict one another on a four-site path. Strict order can fail on a tree when ranks run out. A finite support test characterises universal tree consistency and two algorithms agree on all 32,767 two-value relation families. With three colours even a triangle can leave a report undecided. Keep consistency, independent prediction and cyclic order separate.
+
+**Next experiment — deterministic growth.** Start from one site. Compare a rule that adds a leaf with a rule that also connects the newcomer to neighbours of its attachment site. These give a tree and a clique by induction. Between those controls, copy only neighbours with degree below three and test whether closure persists. Use no cycle score. Track the first independently checkable edge under XOR, the first spanning cycle on actual edges and any dependence on labels or remembered history. Treat inherited neighbourhoods as an explicit assumption. Resolve ties by symmetry or report distinct outcomes. See the [research sequence](research/foundations/comparison-to-cycle/README.md#research-sequence) for threshold, sensitivity and downstream tests. Keep triangle growth as a control.
 
 ## Parallel research thread: records and reversals
 

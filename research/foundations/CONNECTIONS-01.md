@@ -6,6 +6,8 @@
 
 [Comparison networks and emergent cycles](comparison-to-cycle/README.md) studies how local events can generate a cyclic order and what that order reveals about its history.
 
+**14 December 2026 update.** [LOOP-01](comparison-to-cycle/LOOP-01.md) and [LOOP-02](comparison-to-cycle/LOOP-02.md) distinguish checking reports on the input graph from obtaining a cyclic permutation through swaps. The comparison rule determines whether trees can expose contradictions.
+
 ## Organizing structure
 
 ```mermaid

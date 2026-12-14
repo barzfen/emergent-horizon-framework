@@ -34,6 +34,8 @@ Every proposed physical interpretation should include a null model and an explic
 
 ## Immediate next work
 
+- After [LOOP-02](research/foundations/comparison-to-cycle/LOOP-02.md), test [deterministic growth](research/foundations/comparison-to-cycle/README.md#research-sequence) for the first checkable edge and first Hamiltonian cycle separately. Check site relabelling before studying thresholds.
+
 - Wheeler review corrections and WHEELER-58–63 are complete; retain the exact checks alongside subsequent probes.
 - Review [working paper v0.1](research/wheeler/paper-v0.1/README.md): complete the Nakata full-text comparison and obtain external proof review. WHEELER-63 supplies bounded D=6,8,10 scans; all-time larger-sector monotonicity remains open. Preserve the distinction between WHEELER-62’s minimal-seed theorem and WHEELER-61’s other-seed counterexample.
 - Separately repair the growth/comparison clock connection with an explicit combined generator.

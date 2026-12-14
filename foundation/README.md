@@ -12,6 +12,8 @@ Planned documents:
 
 Rule: foundational documents should state mathematics first and physical interpretation separately.
 
+Related research on [comparison rules and loops](../research/foundations/comparison-to-cycle/README.md) asks when edge reports can contradict one another without an external reference.
+
 Completed audits:
 
 - [Assumption audit 01: when are different relational roles forced?](assumption-audit-01/README.md) — a precise graph model, an all-size forcing criterion, assumption-removal counterexamples and exhaustive checks through six vertices. Static structure is distinguished from persistent records.
