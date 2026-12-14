@@ -6,11 +6,26 @@ Admissible comparison is the chosen primitive data of the framework. This resear
 
 | Study | Result |
 | --- | --- |
+| [LOOP-01 — Can comparisons check one another?](LOOP-01.md) | With two hidden values, a same/different report is independently predictable exactly on cycle edges. Proof and exhaustive checks through five sites. |
+| [LOOP-02 — When can a tree contradict itself?](LOOP-02.md) | Exact finite rule criterion, OR and bounded-order counterexamples, and a three-colour triangle with an ambiguous report. |
+| [LOOP-03 — Which loops survive growth?](LOOP-03.md) | A degree cutoff creates a permanent cut vertex. Remembering the last two sites gives a sparse spanning cycle construction. |
+| [LOOP-04 — Can one marked site sustain a spanning cycle?](LOOP-04.md) | One-step obstruction, two-step construction and recovery after one missed edge. |
+| [LOOP-05 — Can a repair survive another missing edge?](LOOP-05.md) | Repeated single omissions after triangle formation cannot cost two consecutive tours. Exactly two omission pairs fail permanently from one site. |
 | [Local swaps produce one cycle](#can-a-comparison-network-generate-a-single-cycle) | One swap per tree edge produces a single directed successor cycle. The output and the tree recover the order of intersecting swaps. |
 | [Tree shape and the order of swaps](branch-shape-order.md) | A shape-based convention resolves distinguishable branches. Exact symmetries block a choice on the individual sites, while all tie choices give one output up to tree symmetry under a fixed ranking. |
 | [Growth by one new comparison](leaf-growth.md) | An inherited schedule projects exactly. Re-ranking can force a different cycle arbitrarily far away, with a sharp logarithmic bound on the number of affected sites. |
 
-## Next questions
+## Research sequence
+
+The first two probes establish the baseline. Each later test can fail independently.
+
+1. **Comparison rules, complete.** [LOOP-01](LOOP-01.md) and [LOOP-02](LOOP-02.md) separate contradiction, prediction and closure.
+2. **Deterministic growth.** [LOOP-03](LOOP-03.md) resolves the cutoff model. [LOOP-04](LOOP-04.md) proves a two-step repair rule with one marker. [LOOP-05](LOOP-05.md) classifies repeated single omissions and all pairs. **LOOP-06 next.** Allow two simultaneous omissions during a later repair after earlier damage. Test whether an alternative tour saves the repair and identify permanent cuts.
+3. **Emergent Hamiltonicity.** Compare local growth and random addition with the original cycle-preserving triangle as a positive control. Track first loop, fraction of checkable edges, first spanning cycle on actual edges, loss and recovery, and legal reversal counts. Record derived successor cycles separately. For sharpness, specify an ensemble and vary edge addition rate at fixed checkpoints. Compare the 10–90% transition width relative to the midpoint across growing sizes where a monotone transition exists. One deterministic history gives a crossing, not a probability curve.
+4. **Sensitivity and observation.** Replay identical states and one-edge perturbations under the same rule. Track how differences grow before and after closure and compare full-state predictions with those from restricted observations. A single divergent outcome cannot establish chaos.
+5. **Downstream tests.** Where moves exist, measure record retention, transport and compact defect survival against matched controls. Test effective dimension separately using graph ball growth across sizes. Check whether these changes precede, coincide with or follow Hamiltonicity. Leave physical interpretation open.
+
+## Open questions from the swap studies
 
 1. Compare histories that keep established local order with rules that reconstruct it after each growth step. Work out when both descriptions can agree over repeated growth.
 2. Work out what the comparison relation can retain when the network has loops. Test whether a local rule can select merging events without already knowing global components.
