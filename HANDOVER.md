@@ -1,6 +1,6 @@
 # EHF research handover
 
-Last updated 7 December 2026 (Australia/Brisbane).
+Last updated 15 December 2026 (Australia/Brisbane).
 
 Start here when returning to EHF or handing the research to someone else. The [main index](README.md#full-research-index) locates individual notes, the [status page](STATUS.md) records the wider programme assessment, and the [roadmap](ROADMAP.md) describes its longer-term goals.
 
@@ -15,6 +15,14 @@ Start here when returning to EHF or handing the research to someone else. The [m
 **Where the physics connection stands.** The memory theorem concerns classical growth under an explicit sampling rule. The signed reversal probes demonstrate interference in a supplied coherent walk. Connecting either result to physical dynamics requires a derivation of the preparation, moves and readout in a specified physical system. The higher-multiplicity collinear colour result is a separate physics-facing thread with an open attribution question.
 
 **Keep this page current.** When a result changes, update its evidence level, link the proof or reproduction, record the next unresolved check and update the date above. Put individual run logs in the relevant probe.
+
+## Bounded side quest: comparison and transport
+
+[Comparison–transport 01](research/foundations/comparison-transport-01/README.md) asks what an admissible comparison must carry beyond permission. In a supplied reversible two-state transport model, a connected graph has exactly `2^(E-V+1)` frame-equivalence classes, distinguished by loop holonomies. The elementary proof is accompanied by exhaustive checks of all 772 connected labelled simple graphs through five vertices and 55,895 edge assignments. This reproduces standard graph gauge theory; no novelty, shtuka theorem or physical derivation is claimed.
+
+**Operational lesson:** an observable can be reconstructed from the permission graph alone only when it is constant across all allowed transport assignments on that graph. Keep permission, transport maps, composition relations and readout distinct. The existing [orientation-holonomy audit](probes/reversals/orientation-holonomy-13/README.md) supplies the stronger EHF-specific question: which naturally induced transport survives growth? Its documented growth obstruction remains.
+
+**Decision:** bounded side quest complete. Retain the criterion in the loop/observer programme; do not open a shtuka research programme on this evidence.
 
 ## Parallel research thread: particle-like defects
 

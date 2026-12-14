@@ -114,6 +114,10 @@ Every Markdown note, retained PDF and Lean proof file on the default branch is i
 
 - [CONNECTIONS-01](research/foundations/CONNECTIONS-01.md)
 
+**`research/foundations/comparison-transport-01/`**
+
+- [Permission, transport and loop observables: proof and exact finite audit](research/foundations/comparison-transport-01/README.md)
+
 **`research/foundations/comparison-to-cycle/`**
 
 - [Guide](research/foundations/comparison-to-cycle/README.md)
