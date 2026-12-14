@@ -13,7 +13,7 @@ EHF is an exploratory constrained-combinatorial research programme, not an estab
 
 The recurring EHF primitive is not a particle, field, geometry, or spacetime. It is a constrained space of distinguishable configurations together with admissible comparisons and transformations. Histories through this structure are treated as potentially more fundamental than object identity at a single state.
 
-**Comparison update, 14 December 2026.** [LOOP-01](research/foundations/comparison-to-cycle/LOOP-01.md) and [LOOP-02](research/foundations/comparison-to-cycle/LOOP-02.md) give proofs and finite checks. Loops are necessary for independent prediction with binary same/different reports. Other rules admit contradictory trees. Whether growth generates loops remains open for the planned models.
+**Comparison update, 14 December 2026.** [LOOP-01](research/foundations/comparison-to-cycle/LOOP-01.md) and [LOOP-02](research/foundations/comparison-to-cycle/LOOP-02.md) give proofs and finite checks. Loops are necessary for independent prediction with binary same/different reports. Other rules admit contradictory trees. [LOOP-03](research/foundations/comparison-to-cycle/LOOP-03.md) proves that bounded neighbour copying can create local cycles and permanently lose Hamiltonicity. A separate two-site history rule retains spanning cycles.
 
 ### 2. Spectral structure and transport
 **Status: COMPUTATIONAL + ANALYTIC TARGET**
