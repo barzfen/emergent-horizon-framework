@@ -48,6 +48,10 @@ Delete one intended extra edge at birth while keeping the mandatory marker edge.
 
 Now $L$ has degree two and the other neighbours of $R$ have degree at least three because they were on the old tour and gained an edge. The next insertion uses $R$–$L$. Its endpoints rise to at least four and exactly three respectively. This restores the induction condition, proving continued survival. The same argument covers the original leaf at size four.
 
+## Animated replay
+
+[Render the 24-second replay](animate_loop04.py) with Python 3, Pillow, FFmpeg with libx264 and the Inter regular and bold fonts at the paths in the script. Run `python3 research/foundations/comparison-to-cycle/animate_loop04.py` to create `EHF_LOOP04.mp4` in the working directory. The replay omits 8–6 at birth eight. It checks the displayed seven- and nine-site tours against the verifier and confirms that eight has no spanning tour.
+
 ## Reproduction
 
 Run `python3 research/foundations/comparison-to-cycle/check_loop_marker.py` from the repository root. It imports [the LOOP-03 graph routines](check_loop_growth.py). Tests use exact tour search and edge deletion through size 18, plus every permutation of baseline inputs through seven sites for both single-marker rules.
