@@ -79,8 +79,11 @@ Run `python3 probe.py` and then `python3 verify.py` from this folder.
 
 ## Mathematical background and attribution
 
+**Subsequent results:** [EVENT-01 / HOL-06](../event-groupoid-14/README.md) implements the event-labelled follow-up proposed above. [HOL-07](../growth-coherence-15/README.md), dated 16 December 2026, reproduces it, proves a growth-compatible middle-preserving three-sector family and computes the finite minimum repair of the canonical-Pi restriction. The negative result for the original projection-compatible OPW23 subgraph remains valid.
+
 - Voltage assignments and inverse edges: https://doi.org/10.1016/j.jctb.2018.01.007
 - Coxeter commutation and braid relations: https://www.symmetricfunctions.com/permutations.htm
 - Earlier EHF probes: [GROW-LIFT-04](../growth-lift-12/README.md), [GROW-LIFT-03](../growth-lift-11/README.md), [EHF-WIEF-02](../../../research/wieferich/EHF-WIEF-02/README.md).
 
 **Bottom line:** A real finite orientation holonomy exists under OPW23, but **persistence under the chosen EHF growth rule remains unestablished and fails on the projection-compatible subgraph tested here**.
+

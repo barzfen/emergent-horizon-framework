@@ -30,7 +30,7 @@ For individual notes and proofs, jump to the [full research index](#full-researc
 | Topic | Entry points |
 | --- | --- |
 | **Hamiltonian cycles and admissible comparisons** | [HC studies](research/hamiltonian-cycle/README.md) investigate which partial routes can share a search state, with an exact attachment rule and a minimal counterexample to a degree-based comparison. |
-| **Reversal rules, transport, and holonomy** | [Reversal series](probes/reversals/README.md) · [All-length MICRO connectivity](probes/reversals/all-length-01/README.md) · [Rare reversal channels](probes/reversals/rare-channel-02/README.md) · [Orientation holonomy](probes/reversals/orientation-holonomy-13/README.md) · [Reversal event groupoid](probes/reversals/event-groupoid-14/README.md). These studies distinguish the admissible moves, their orientations, and any rates assigned to them. |
+| **Reversal rules, transport, and holonomy** | [Reversal series](probes/reversals/README.md) · [All-length MICRO connectivity](probes/reversals/all-length-01/README.md) · [Rare reversal channels](probes/reversals/rare-channel-02/README.md) · [Orientation holonomy](probes/reversals/orientation-holonomy-13/README.md) · [Reversal event groupoid](probes/reversals/event-groupoid-14/README.md) · [Growth-compatible transport and three sectors](probes/reversals/growth-coherence-15/README.md). The last probe proves an all-size result for its specified three-mark rule and gives an exact finite repair of the older Pi obstruction. |
 | **Dimensions and geometry of reversal graphs** | [DIM-01–09](probes/dimensions) · [Graph distance and return probabilities](probes/dimensions/ehf-dim-01/README.md) · [Permutahedral-product chamber theorem](probes/dimensions/ehf-dim-09/README.md). The theorem describes a specified ordered parity chamber. Spectral and physical dimension are separate questions. |
 | **Signed-graph reconstruction** | [SIGN-01–03](research/signed-graph-reconstruction/README.md) tests which sector, orientation and directional insertion information can be recovered from reversal data. |
 | **Quantum comparison and classical controls** | [QM bridge revisits 01–03](probes/qm-bridge/README.md) cover coherent controls, signed orientation transport and operational readout. The tested transport statistics admit a classical explanation on oriented tours. The [CROSS guide](research/cbb-binary/GROWTH-CLOCKS-AND-BELL.md) continues with growth clocks, detector controls and Bell circuits with supplied coherent dynamics. |
@@ -415,6 +415,10 @@ Every Markdown note, retained PDF and Lean proof file on the default branch is i
 **`probes/reversals/growth-lift-12/`**
 
 - [Guide](probes/reversals/growth-lift-12/README.md)
+
+**`probes/reversals/growth-coherence-15/`**
+
+- [Guide, all-size proof and finite repair](probes/reversals/growth-coherence-15/README.md)
 
 **`probes/reversals/local-reconnect-04/`**
 
@@ -1015,3 +1019,4 @@ Every Markdown note, retained PDF and Lean proof file on the default branch is i
 - [raf_odd_preserve_world_chamber_and_boundary_dynamics_v6](research/opw/sources/raf_odd_preserve_world_chamber_and_boundary_dynamics_v6.md)
 
 </details>
+

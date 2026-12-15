@@ -1,6 +1,6 @@
 # EHF research handover
 
-Last updated 7 December 2026 (Australia/Brisbane).
+Last updated 16 December 2026 (Australia/Brisbane).
 
 Start here when returning to EHF or handing the research to someone else. The [main index](README.md#full-research-index) locates individual notes, the [status page](STATUS.md) records the wider programme assessment, and the [roadmap](ROADMAP.md) describes its longer-term goals.
 
@@ -15,6 +15,14 @@ Start here when returning to EHF or handing the research to someone else. The [m
 **Where the physics connection stands.** The memory theorem concerns classical growth under an explicit sampling rule. The signed reversal probes demonstrate interference in a supplied coherent walk. Connecting either result to physical dynamics requires a derivation of the preparation, moves and readout in a specified physical system. The higher-multiplicity collinear colour result is a separate physics-facing thread with an open attribution question.
 
 **Keep this page current.** When a result changes, update its evidence level, link the proof or reproduction, record the next unresolved check and update the date above. Put individual run logs in the relevant probe.
+
+## Parallel research thread: comparison transport through growth
+
+**16 December 2026 — bounded investigation complete.** [HOL-07 / GROW-COHERENCE-01](probes/reversals/growth-coherence-15/README.md) reproduces [EVENT-01](probes/reversals/event-groupoid-14/README.md), then constructs a growth-compatible event rule that preserves the middle label of the three-mark run. It has exactly three sectors and nonzero natural orientation holonomy in each at every size n >= 5, with an elementary proof and exhaustive, separately implemented checks at sizes 5–9. All 138,672 direct-versus-staged event projection checks pass for the middle rule; all retained nonzero witnesses remain nonzero on projection to each smaller tested size.
+
+**Pi obstruction and finite repair.** The original 9→7 canonical-Pi failure reproduces: 2,640 of 8,160 directed events project to forbidden parent events. Holding the 9-level family fixed, the smallest downward repair across 9→7→5 adds 156 directed events at size 7 and merges its 15 components to three, all with nonzero orientation holonomy. This finite repair has 324 events; the simple all-size middle rule has 432 at size 7. Do not identify the sufficient rule with the finite minimum.
+
+**Scope and next unresolved question.** The middle label is conserved by the chosen rule, on a carrier with exactly three supplied marked labels. This establishes coexistence of growth-compatible transport and fragmentation; it does not select a physical dynamics, derive quantum phases or reproduce Witten's continuum construction. A reason to select this rule independently of the desired invariant remains open. The bounded probe is complete; its note links the code, proof, results and source attribution.
 
 ## Parallel research thread: particle-like defects
 
@@ -35,7 +43,7 @@ The pairing rule and Axiom (I) raised in the clock discussion still need a sourc
 | Research threads | What the comparison supports |
 | --- | --- |
 | Wheeler run growth, MICRO observers and Julstce | The Wheeler run representation gives a long-time result for detector-order memory in Julstce. The MICRO observer audit explains why a coarser readout can have closed predictive dynamics while still throwing away information. |
-| Reversal events, label parity and coherent walks | Distinct histories can have the same visible endpoint and leave different label permutations. A supplied coherent walk can read out some signs. The both-colour case and the restriction to reversals of lengths 2–4 give exact cases where the chosen readout hides them. An earlier orientation-holonomy study also found trivial holonomy on the tested growth-projectable moves in its own model. |
+| Reversal events, label parity and coherent walks | Distinct histories can have the same visible endpoint and leave different label permutations. A supplied coherent walk can read out some signs. The both-colour case and the restriction to reversals of lengths 2–4 give exact cases where the chosen readout hides them. [EVENT-01](probes/reversals/event-groupoid-14/README.md) repairs MICRO-only event transport under deletion; [HOL-07](probes/reversals/growth-coherence-15/README.md) gives a growth-compatible three-sector rule and the finite minimum repair of the older canonical-Pi obstruction. Neither selects coherent dynamics or a physical phase law. |
 | CBB growth and reference | The [lineage](research/cbb-binary/CROSS-62-blind-growth.md) and [reference](research/cbb-binary/CROSS-58-growth-reference.md) probes expose two separate issues: what the observations can identify, and which coherent phases can be defined consistently during growth. Their carrier differs from the binary no-isolation rings, so they supply questions and controls for a comparison. |
 | Amplitudes, ordering and collinear colour | The [nine-point reconstruction](research/amplitudes/nine-point-tail/README.md) is a separate exact result in its stated scope. For the [collinear work](research/amplitudes/collinear-colour/literature.md), ordinary four-gluon colour algebra already gives the symmetric ratio. The possible contribution is the precise higher-multiplicity finite-coefficient statement on the specified path. Its relation to existing amplitude identities needs to be settled before making a priority claim. |
 | Hamiltonian-cycle and dimension work | These threads establish results about combinatorial reconstruction, continuation and the geometry of specific configuration spaces. A physical interpretation would require an independently justified map between those structures and physical observables. |
@@ -110,4 +118,7 @@ The limiting calculation uses NumPy. Codex assisted in deriving the limit, writi
 - [MICRO observer compatibility](probes/micro/observer-compatibility-01/README.md)
 - [Same-colour label parity](probes/qm-bridge/label-parity/README.md)
 - [Orientation holonomy](probes/reversals/orientation-holonomy-13/README.md)
+- [Event-labelled orientation and growth](probes/reversals/event-groupoid-14/README.md)
+- [Growth-compatible comparison transport and three sectors](probes/reversals/growth-coherence-15/README.md)
 - [Amplitude results and limits](research/amplitudes/README.md)
+

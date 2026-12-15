@@ -1,0 +1,3679 @@
+{
+  "probe": "EHF-HOL-07 / GROW-COHERENCE-01",
+  "sizes": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "models": {
+    "MICRO_5": {
+      "n": 5,
+      "states": 6,
+      "directed_events": 36,
+      "simple_edges": 9,
+      "components": 1,
+      "component_sizes": {
+        "6": 1
+      },
+      "nonzero_orientation_components": 1,
+      "events_per_directed_pair": {
+        "2": 18
+      },
+      "witnesses": [
+        [
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "target": [
+              0,
+              2,
+              1,
+              3,
+              4
+            ],
+            "support": [
+              1,
+              2
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              2,
+              1,
+              3,
+              4
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "support": [
+              0,
+              3,
+              4
+            ],
+            "voltage": 1
+          }
+        ]
+      ]
+    },
+    "Pi_5": {
+      "n": 5,
+      "states": 6,
+      "directed_events": 12,
+      "simple_edges": 3,
+      "components": 3,
+      "component_sizes": {
+        "2": 3
+      },
+      "nonzero_orientation_components": 3,
+      "events_per_directed_pair": {
+        "2": 6
+      },
+      "witnesses": [
+        [
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              4
+            ],
+            "support": [
+              0,
+              4
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              4
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          }
+        ]
+      ]
+    },
+    "middle_5": {
+      "n": 5,
+      "states": 6,
+      "directed_events": 12,
+      "simple_edges": 3,
+      "components": 3,
+      "component_sizes": {
+        "2": 3
+      },
+      "nonzero_orientation_components": 3,
+      "events_per_directed_pair": {
+        "2": 6
+      },
+      "witnesses": [
+        [
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              4
+            ],
+            "support": [
+              0,
+              4
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              4
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          }
+        ],
+        [
+          {
+            "source": [
+              0,
+              1,
+              3,
+              2,
+              4
+            ],
+            "target": [
+              0,
+              2,
+              3,
+              1,
+              4
+            ],
+            "support": [
+              0,
+              4
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              2,
+              3,
+              1,
+              4
+            ],
+            "target": [
+              0,
+              1,
+              3,
+              2,
+              4
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          }
+        ],
+        [
+          {
+            "source": [
+              0,
+              2,
+              1,
+              3,
+              4
+            ],
+            "target": [
+              0,
+              3,
+              1,
+              2,
+              4
+            ],
+            "support": [
+              0,
+              4
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              3,
+              1,
+              2,
+              4
+            ],
+            "target": [
+              0,
+              2,
+              1,
+              3,
+              4
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          }
+        ]
+      ]
+    },
+    "MICRO_6": {
+      "n": 6,
+      "states": 18,
+      "directed_events": 108,
+      "simple_edges": 45,
+      "components": 1,
+      "component_sizes": {
+        "18": 1
+      },
+      "nonzero_orientation_components": 1,
+      "events_per_directed_pair": {
+        "1": 72,
+        "2": 18
+      },
+      "witnesses": [
+        [
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              4,
+              5
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "support": [
+              0,
+              4,
+              5
+            ],
+            "voltage": 1
+          }
+        ]
+      ]
+    },
+    "Pi_6": {
+      "n": 6,
+      "states": 18,
+      "directed_events": 36,
+      "simple_edges": 9,
+      "components": 9,
+      "component_sizes": {
+        "2": 9
+      },
+      "nonzero_orientation_components": 9,
+      "events_per_directed_pair": {
+        "2": 18
+      },
+      "witnesses": [
+        [
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              4,
+              5
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "support": [
+              0,
+              4,
+              5
+            ],
+            "voltage": 1
+          }
+        ]
+      ]
+    },
+    "middle_6": {
+      "n": 6,
+      "states": 18,
+      "directed_events": 72,
+      "simple_edges": 27,
+      "components": 3,
+      "component_sizes": {
+        "6": 3
+      },
+      "nonzero_orientation_components": 3,
+      "events_per_directed_pair": {
+        "1": 36,
+        "2": 18
+      },
+      "witnesses": [
+        [
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              4,
+              5
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "support": [
+              0,
+              4,
+              5
+            ],
+            "voltage": 1
+          }
+        ],
+        [
+          {
+            "source": [
+              0,
+              1,
+              3,
+              2,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              2,
+              3,
+              1,
+              4,
+              5
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              2,
+              3,
+              1,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              1,
+              3,
+              2,
+              4,
+              5
+            ],
+            "support": [
+              0,
+              4,
+              5
+            ],
+            "voltage": 1
+          }
+        ],
+        [
+          {
+            "source": [
+              0,
+              2,
+              1,
+              3,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              3,
+              1,
+              2,
+              4,
+              5
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              1,
+              2,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              2,
+              1,
+              3,
+              4,
+              5
+            ],
+            "support": [
+              0,
+              4,
+              5
+            ],
+            "voltage": 1
+          }
+        ]
+      ]
+    },
+    "MICRO_7": {
+      "n": 7,
+      "states": 72,
+      "directed_events": 576,
+      "simple_edges": 288,
+      "components": 1,
+      "component_sizes": {
+        "72": 1
+      },
+      "nonzero_orientation_components": 1,
+      "events_per_directed_pair": {
+        "1": 576
+      },
+      "witnesses": [
+        [
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              6
+            ],
+            "support": [
+              4,
+              5
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              6
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              6,
+              4
+            ],
+            "support": [
+              4,
+              6
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              6,
+              4
+            ],
+            "target": [
+              0,
+              4,
+              1,
+              2,
+              3,
+              5,
+              6
+            ],
+            "support": [
+              0,
+              4
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              4,
+              1,
+              2,
+              3,
+              5,
+              6
+            ],
+            "target": [
+              0,
+              4,
+              3,
+              2,
+              1,
+              5,
+              6
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              4,
+              3,
+              2,
+              1,
+              5,
+              6
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "support": [
+              0,
+              5,
+              6
+            ],
+            "voltage": 1
+          }
+        ]
+      ]
+    },
+    "Pi_7": {
+      "n": 7,
+      "states": 72,
+      "directed_events": 168,
+      "simple_edges": 84,
+      "components": 15,
+      "component_sizes": {
+        "6": 3,
+        "4": 6,
+        "8": 3,
+        "2": 3
+      },
+      "nonzero_orientation_components": 3,
+      "events_per_directed_pair": {
+        "1": 168
+      },
+      "witnesses": [
+        [
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              6
+            ],
+            "target": [
+              0,
+              4,
+              5,
+              3,
+              2,
+              1,
+              6
+            ],
+            "support": [
+              0,
+              6
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              4,
+              5,
+              3,
+              2,
+              1,
+              6
+            ],
+            "target": [
+              0,
+              4,
+              6,
+              1,
+              2,
+              3,
+              5
+            ],
+            "support": [
+              0,
+              4
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              4,
+              6,
+              1,
+              2,
+              3,
+              5
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              6,
+              4,
+              5
+            ],
+            "support": [
+              0,
+              5
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              6,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              6,
+              4,
+              5
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              6,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              6
+            ],
+            "support": [
+              4,
+              5,
+              6
+            ],
+            "voltage": 0
+          }
+        ]
+      ]
+    },
+    "middle_7": {
+      "n": 7,
+      "states": 72,
+      "directed_events": 432,
+      "simple_edges": 216,
+      "components": 3,
+      "component_sizes": {
+        "24": 3
+      },
+      "nonzero_orientation_components": 3,
+      "events_per_directed_pair": {
+        "1": 432
+      },
+      "witnesses": [
+        [
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              6
+            ],
+            "support": [
+              4,
+              5
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              6
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              6,
+              4
+            ],
+            "support": [
+              4,
+              6
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              6,
+              4
+            ],
+            "target": [
+              0,
+              4,
+              1,
+              2,
+              3,
+              5,
+              6
+            ],
+            "support": [
+              0,
+              4
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              4,
+              1,
+              2,
+              3,
+              5,
+              6
+            ],
+            "target": [
+              0,
+              4,
+              3,
+              2,
+              1,
+              5,
+              6
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              4,
+              3,
+              2,
+              1,
+              5,
+              6
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "support": [
+              0,
+              5,
+              6
+            ],
+            "voltage": 1
+          }
+        ],
+        [
+          {
+            "source": [
+              0,
+              1,
+              3,
+              2,
+              4,
+              5,
+              6
+            ],
+            "target": [
+              0,
+              1,
+              3,
+              2,
+              5,
+              4,
+              6
+            ],
+            "support": [
+              4,
+              5
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              1,
+              3,
+              2,
+              5,
+              4,
+              6
+            ],
+            "target": [
+              0,
+              1,
+              3,
+              2,
+              5,
+              6,
+              4
+            ],
+            "support": [
+              4,
+              6
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              1,
+              3,
+              2,
+              5,
+              6,
+              4
+            ],
+            "target": [
+              0,
+              4,
+              1,
+              3,
+              2,
+              5,
+              6
+            ],
+            "support": [
+              0,
+              4
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              4,
+              1,
+              3,
+              2,
+              5,
+              6
+            ],
+            "target": [
+              0,
+              4,
+              2,
+              3,
+              1,
+              5,
+              6
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              4,
+              2,
+              3,
+              1,
+              5,
+              6
+            ],
+            "target": [
+              0,
+              1,
+              3,
+              2,
+              4,
+              5,
+              6
+            ],
+            "support": [
+              0,
+              5,
+              6
+            ],
+            "voltage": 1
+          }
+        ],
+        [
+          {
+            "source": [
+              0,
+              2,
+              1,
+              3,
+              4,
+              5,
+              6
+            ],
+            "target": [
+              0,
+              2,
+              1,
+              3,
+              5,
+              4,
+              6
+            ],
+            "support": [
+              4,
+              5
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              2,
+              1,
+              3,
+              5,
+              4,
+              6
+            ],
+            "target": [
+              0,
+              2,
+              1,
+              3,
+              5,
+              6,
+              4
+            ],
+            "support": [
+              4,
+              6
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              2,
+              1,
+              3,
+              5,
+              6,
+              4
+            ],
+            "target": [
+              0,
+              4,
+              2,
+              1,
+              3,
+              5,
+              6
+            ],
+            "support": [
+              0,
+              4
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              4,
+              2,
+              1,
+              3,
+              5,
+              6
+            ],
+            "target": [
+              0,
+              4,
+              3,
+              1,
+              2,
+              5,
+              6
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              4,
+              3,
+              1,
+              2,
+              5,
+              6
+            ],
+            "target": [
+              0,
+              2,
+              1,
+              3,
+              4,
+              5,
+              6
+            ],
+            "support": [
+              0,
+              5,
+              6
+            ],
+            "voltage": 1
+          }
+        ]
+      ]
+    },
+    "MICRO_8": {
+      "n": 8,
+      "states": 360,
+      "directed_events": 3600,
+      "simple_edges": 1800,
+      "components": 1,
+      "component_sizes": {
+        "360": 1
+      },
+      "nonzero_orientation_components": 1,
+      "events_per_directed_pair": {
+        "1": 3600
+      },
+      "witnesses": [
+        [
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              4,
+              5,
+              6,
+              7
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              4,
+              5,
+              6,
+              7
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              6,
+              5,
+              4,
+              7
+            ],
+            "support": [
+              4,
+              5,
+              6
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              6,
+              5,
+              4,
+              7
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              6,
+              7,
+              4,
+              5
+            ],
+            "support": [
+              4,
+              5,
+              7
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              6,
+              7,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              5,
+              4,
+              3,
+              2,
+              1,
+              6,
+              7
+            ],
+            "support": [
+              0,
+              4,
+              5
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              5,
+              4,
+              3,
+              2,
+              1,
+              6,
+              7
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "support": [
+              0,
+              6,
+              7
+            ],
+            "voltage": 1
+          }
+        ]
+      ]
+    },
+    "Pi_8": {
+      "n": 8,
+      "states": 360,
+      "directed_events": 1440,
+      "simple_edges": 720,
+      "components": 30,
+      "component_sizes": {
+        "12": 30
+      },
+      "nonzero_orientation_components": 30,
+      "events_per_directed_pair": {
+        "1": 1440
+      },
+      "witnesses": [
+        [
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              4,
+              5,
+              6,
+              7
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              4,
+              5,
+              6,
+              7
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              6,
+              5,
+              4,
+              7
+            ],
+            "support": [
+              4,
+              5,
+              6
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              6,
+              5,
+              4,
+              7
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              6,
+              7,
+              4,
+              5
+            ],
+            "support": [
+              4,
+              5,
+              7
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              6,
+              7,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              5,
+              4,
+              3,
+              2,
+              1,
+              6,
+              7
+            ],
+            "support": [
+              0,
+              4,
+              5
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              5,
+              4,
+              3,
+              2,
+              1,
+              6,
+              7
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "support": [
+              0,
+              6,
+              7
+            ],
+            "voltage": 1
+          }
+        ]
+      ]
+    },
+    "middle_8": {
+      "n": 8,
+      "states": 360,
+      "directed_events": 2880,
+      "simple_edges": 1440,
+      "components": 3,
+      "component_sizes": {
+        "120": 3
+      },
+      "nonzero_orientation_components": 3,
+      "events_per_directed_pair": {
+        "1": 2880
+      },
+      "witnesses": [
+        [
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              4,
+              5,
+              6,
+              7
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              4,
+              5,
+              6,
+              7
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              6,
+              5,
+              4,
+              7
+            ],
+            "support": [
+              4,
+              5,
+              6
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              6,
+              5,
+              4,
+              7
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              6,
+              7,
+              4,
+              5
+            ],
+            "support": [
+              4,
+              5,
+              7
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              6,
+              7,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              5,
+              4,
+              3,
+              2,
+              1,
+              6,
+              7
+            ],
+            "support": [
+              0,
+              4,
+              5
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              5,
+              4,
+              3,
+              2,
+              1,
+              6,
+              7
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "support": [
+              0,
+              6,
+              7
+            ],
+            "voltage": 1
+          }
+        ],
+        [
+          {
+            "source": [
+              0,
+              1,
+              3,
+              2,
+              4,
+              5,
+              6,
+              7
+            ],
+            "target": [
+              0,
+              2,
+              3,
+              1,
+              4,
+              5,
+              6,
+              7
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              2,
+              3,
+              1,
+              4,
+              5,
+              6,
+              7
+            ],
+            "target": [
+              0,
+              2,
+              3,
+              1,
+              6,
+              5,
+              4,
+              7
+            ],
+            "support": [
+              4,
+              5,
+              6
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              2,
+              3,
+              1,
+              6,
+              5,
+              4,
+              7
+            ],
+            "target": [
+              0,
+              2,
+              3,
+              1,
+              6,
+              7,
+              4,
+              5
+            ],
+            "support": [
+              4,
+              5,
+              7
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              2,
+              3,
+              1,
+              6,
+              7,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              5,
+              4,
+              2,
+              3,
+              1,
+              6,
+              7
+            ],
+            "support": [
+              0,
+              4,
+              5
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              5,
+              4,
+              2,
+              3,
+              1,
+              6,
+              7
+            ],
+            "target": [
+              0,
+              1,
+              3,
+              2,
+              4,
+              5,
+              6,
+              7
+            ],
+            "support": [
+              0,
+              6,
+              7
+            ],
+            "voltage": 1
+          }
+        ],
+        [
+          {
+            "source": [
+              0,
+              2,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "target": [
+              0,
+              3,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7
+            ],
+            "target": [
+              0,
+              3,
+              1,
+              2,
+              6,
+              5,
+              4,
+              7
+            ],
+            "support": [
+              4,
+              5,
+              6
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              1,
+              2,
+              6,
+              5,
+              4,
+              7
+            ],
+            "target": [
+              0,
+              3,
+              1,
+              2,
+              6,
+              7,
+              4,
+              5
+            ],
+            "support": [
+              4,
+              5,
+              7
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              1,
+              2,
+              6,
+              7,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              5,
+              4,
+              3,
+              1,
+              2,
+              6,
+              7
+            ],
+            "support": [
+              0,
+              4,
+              5
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              5,
+              4,
+              3,
+              1,
+              2,
+              6,
+              7
+            ],
+            "target": [
+              0,
+              2,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "support": [
+              0,
+              6,
+              7
+            ],
+            "voltage": 1
+          }
+        ]
+      ]
+    },
+    "MICRO_9": {
+      "n": 9,
+      "states": 2160,
+      "directed_events": 25920,
+      "simple_edges": 12960,
+      "components": 1,
+      "component_sizes": {
+        "2160": 1
+      },
+      "nonzero_orientation_components": 1,
+      "events_per_directed_pair": {
+        "1": 25920
+      },
+      "witnesses": [
+        [
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              6,
+              7,
+              8
+            ],
+            "support": [
+              4,
+              5
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              6,
+              7,
+              8
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              6,
+              8,
+              7
+            ],
+            "support": [
+              7,
+              8
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              6,
+              8,
+              7
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              5,
+              4,
+              6,
+              8,
+              7
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              5,
+              4,
+              6,
+              8,
+              7
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              5,
+              8,
+              6,
+              4,
+              7
+            ],
+            "support": [
+              4,
+              6,
+              8
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              5,
+              8,
+              6,
+              4,
+              7
+            ],
+            "target": [
+              0,
+              6,
+              8,
+              5,
+              1,
+              2,
+              3,
+              4,
+              7
+            ],
+            "support": [
+              0,
+              4,
+              7
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              6,
+              8,
+              5,
+              1,
+              2,
+              3,
+              4,
+              7
+            ],
+            "target": [
+              0,
+              6,
+              7,
+              4,
+              3,
+              2,
+              1,
+              5,
+              8
+            ],
+            "support": [
+              0,
+              6
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              6,
+              7,
+              4,
+              3,
+              2,
+              1,
+              5,
+              8
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              7,
+              6,
+              5,
+              8
+            ],
+            "support": [
+              0,
+              5,
+              8
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              7,
+              6,
+              5,
+              8
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "support": [
+              5,
+              6,
+              7
+            ],
+            "voltage": 0
+          }
+        ]
+      ]
+    },
+    "Pi_9": {
+      "n": 9,
+      "states": 2160,
+      "directed_events": 8160,
+      "simple_edges": 4080,
+      "components": 111,
+      "component_sizes": {
+        "42": 3,
+        "36": 3,
+        "56": 6,
+        "32": 6,
+        "28": 3,
+        "24": 3,
+        "48": 6,
+        "64": 3,
+        "72": 3,
+        "40": 3,
+        "12": 3,
+        "10": 9,
+        "8": 15,
+        "6": 12,
+        "4": 21,
+        "2": 12
+      },
+      "nonzero_orientation_components": 9,
+      "events_per_directed_pair": {
+        "1": 8160
+      },
+      "witnesses": [
+        [
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              7,
+              6,
+              8
+            ],
+            "target": [
+              0,
+              6,
+              7,
+              4,
+              5,
+              3,
+              2,
+              1,
+              8
+            ],
+            "support": [
+              0,
+              8
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              6,
+              7,
+              4,
+              5,
+              3,
+              2,
+              1,
+              8
+            ],
+            "target": [
+              0,
+              6,
+              8,
+              1,
+              2,
+              3,
+              5,
+              4,
+              7
+            ],
+            "support": [
+              0,
+              6
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              6,
+              8,
+              1,
+              2,
+              3,
+              5,
+              4,
+              7
+            ],
+            "target": [
+              0,
+              4,
+              5,
+              3,
+              2,
+              1,
+              8,
+              6,
+              7
+            ],
+            "support": [
+              0,
+              7
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              4,
+              5,
+              3,
+              2,
+              1,
+              8,
+              6,
+              7
+            ],
+            "target": [
+              0,
+              4,
+              7,
+              6,
+              8,
+              1,
+              2,
+              3,
+              5
+            ],
+            "support": [
+              0,
+              4
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              4,
+              7,
+              6,
+              8,
+              1,
+              2,
+              3,
+              5
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              8,
+              6,
+              7,
+              4,
+              5
+            ],
+            "support": [
+              0,
+              5
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              8,
+              6,
+              7,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              8,
+              6,
+              7,
+              4,
+              5
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              8,
+              6,
+              7,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              7,
+              6,
+              8,
+              4,
+              5
+            ],
+            "support": [
+              6,
+              7,
+              8
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              7,
+              6,
+              8,
+              4,
+              5
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              7,
+              4,
+              8,
+              6,
+              5
+            ],
+            "support": [
+              4,
+              6,
+              8
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              7,
+              4,
+              8,
+              6,
+              5
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              7,
+              4,
+              5,
+              6,
+              8
+            ],
+            "support": [
+              5,
+              6,
+              8
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              7,
+              4,
+              5,
+              6,
+              8
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              7,
+              6,
+              8
+            ],
+            "support": [
+              4,
+              5,
+              7
+            ],
+            "voltage": 0
+          }
+        ]
+      ]
+    },
+    "middle_9": {
+      "n": 9,
+      "states": 2160,
+      "directed_events": 21600,
+      "simple_edges": 10800,
+      "components": 3,
+      "component_sizes": {
+        "720": 3
+      },
+      "nonzero_orientation_components": 3,
+      "events_per_directed_pair": {
+        "1": 21600
+      },
+      "witnesses": [
+        [
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              6,
+              7,
+              8
+            ],
+            "support": [
+              4,
+              5
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              6,
+              7,
+              8
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              6,
+              8,
+              7
+            ],
+            "support": [
+              7,
+              8
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              4,
+              6,
+              8,
+              7
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              5,
+              4,
+              6,
+              8,
+              7
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              5,
+              4,
+              6,
+              8,
+              7
+            ],
+            "target": [
+              0,
+              3,
+              2,
+              1,
+              5,
+              8,
+              6,
+              4,
+              7
+            ],
+            "support": [
+              4,
+              6,
+              8
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              2,
+              1,
+              5,
+              8,
+              6,
+              4,
+              7
+            ],
+            "target": [
+              0,
+              6,
+              8,
+              5,
+              1,
+              2,
+              3,
+              4,
+              7
+            ],
+            "support": [
+              0,
+              4,
+              7
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              6,
+              8,
+              5,
+              1,
+              2,
+              3,
+              4,
+              7
+            ],
+            "target": [
+              0,
+              6,
+              7,
+              4,
+              3,
+              2,
+              1,
+              5,
+              8
+            ],
+            "support": [
+              0,
+              6
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              6,
+              7,
+              4,
+              3,
+              2,
+              1,
+              5,
+              8
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              7,
+              6,
+              5,
+              8
+            ],
+            "support": [
+              0,
+              5,
+              8
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              7,
+              6,
+              5,
+              8
+            ],
+            "target": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "support": [
+              5,
+              6,
+              7
+            ],
+            "voltage": 0
+          }
+        ],
+        [
+          {
+            "source": [
+              0,
+              1,
+              3,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "target": [
+              0,
+              1,
+              3,
+              2,
+              5,
+              4,
+              6,
+              7,
+              8
+            ],
+            "support": [
+              4,
+              5
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              1,
+              3,
+              2,
+              5,
+              4,
+              6,
+              7,
+              8
+            ],
+            "target": [
+              0,
+              1,
+              3,
+              2,
+              5,
+              4,
+              6,
+              8,
+              7
+            ],
+            "support": [
+              7,
+              8
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              1,
+              3,
+              2,
+              5,
+              4,
+              6,
+              8,
+              7
+            ],
+            "target": [
+              0,
+              2,
+              3,
+              1,
+              5,
+              4,
+              6,
+              8,
+              7
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              2,
+              3,
+              1,
+              5,
+              4,
+              6,
+              8,
+              7
+            ],
+            "target": [
+              0,
+              2,
+              3,
+              1,
+              5,
+              8,
+              6,
+              4,
+              7
+            ],
+            "support": [
+              4,
+              6,
+              8
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              2,
+              3,
+              1,
+              5,
+              8,
+              6,
+              4,
+              7
+            ],
+            "target": [
+              0,
+              6,
+              8,
+              5,
+              1,
+              3,
+              2,
+              4,
+              7
+            ],
+            "support": [
+              0,
+              4,
+              7
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              6,
+              8,
+              5,
+              1,
+              3,
+              2,
+              4,
+              7
+            ],
+            "target": [
+              0,
+              6,
+              7,
+              4,
+              2,
+              3,
+              1,
+              5,
+              8
+            ],
+            "support": [
+              0,
+              6
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              6,
+              7,
+              4,
+              2,
+              3,
+              1,
+              5,
+              8
+            ],
+            "target": [
+              0,
+              1,
+              3,
+              2,
+              4,
+              7,
+              6,
+              5,
+              8
+            ],
+            "support": [
+              0,
+              5,
+              8
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              1,
+              3,
+              2,
+              4,
+              7,
+              6,
+              5,
+              8
+            ],
+            "target": [
+              0,
+              1,
+              3,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "support": [
+              5,
+              6,
+              7
+            ],
+            "voltage": 0
+          }
+        ],
+        [
+          {
+            "source": [
+              0,
+              2,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "target": [
+              0,
+              2,
+              1,
+              3,
+              5,
+              4,
+              6,
+              7,
+              8
+            ],
+            "support": [
+              4,
+              5
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              2,
+              1,
+              3,
+              5,
+              4,
+              6,
+              7,
+              8
+            ],
+            "target": [
+              0,
+              2,
+              1,
+              3,
+              5,
+              4,
+              6,
+              8,
+              7
+            ],
+            "support": [
+              7,
+              8
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              2,
+              1,
+              3,
+              5,
+              4,
+              6,
+              8,
+              7
+            ],
+            "target": [
+              0,
+              3,
+              1,
+              2,
+              5,
+              4,
+              6,
+              8,
+              7
+            ],
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              1,
+              2,
+              5,
+              4,
+              6,
+              8,
+              7
+            ],
+            "target": [
+              0,
+              3,
+              1,
+              2,
+              5,
+              8,
+              6,
+              4,
+              7
+            ],
+            "support": [
+              4,
+              6,
+              8
+            ],
+            "voltage": 0
+          },
+          {
+            "source": [
+              0,
+              3,
+              1,
+              2,
+              5,
+              8,
+              6,
+              4,
+              7
+            ],
+            "target": [
+              0,
+              6,
+              8,
+              5,
+              2,
+              1,
+              3,
+              4,
+              7
+            ],
+            "support": [
+              0,
+              4,
+              7
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              6,
+              8,
+              5,
+              2,
+              1,
+              3,
+              4,
+              7
+            ],
+            "target": [
+              0,
+              6,
+              7,
+              4,
+              3,
+              1,
+              2,
+              5,
+              8
+            ],
+            "support": [
+              0,
+              6
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              6,
+              7,
+              4,
+              3,
+              1,
+              2,
+              5,
+              8
+            ],
+            "target": [
+              0,
+              2,
+              1,
+              3,
+              4,
+              7,
+              6,
+              5,
+              8
+            ],
+            "support": [
+              0,
+              5,
+              8
+            ],
+            "voltage": 1
+          },
+          {
+            "source": [
+              0,
+              2,
+              1,
+              3,
+              4,
+              7,
+              6,
+              5,
+              8
+            ],
+            "target": [
+              0,
+              2,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "support": [
+              5,
+              6,
+              7
+            ],
+            "voltage": 0
+          }
+        ]
+      ]
+    }
+  },
+  "projections": {
+    "MICRO_6_to_5": {
+      "higher": 6,
+      "lower": 5,
+      "events": 108,
+      "counts": {
+        "legal": 84,
+        "identity": 24
+      },
+      "distinct_nonidentity_images": 24,
+      "first_forbidden_child_event": []
+    },
+    "middle_6_to_5": {
+      "higher": 6,
+      "lower": 5,
+      "events": 72,
+      "counts": {
+        "identity": 24,
+        "legal": 48
+      },
+      "distinct_nonidentity_images": 12,
+      "first_forbidden_child_event": []
+    },
+    "MICRO_7_to_5": {
+      "higher": 7,
+      "lower": 5,
+      "events": 576,
+      "counts": {
+        "legal": 324,
+        "identity": 252
+      },
+      "distinct_nonidentity_images": 24,
+      "first_forbidden_child_event": []
+    },
+    "middle_7_to_5": {
+      "higher": 7,
+      "lower": 5,
+      "events": 432,
+      "counts": {
+        "identity": 252,
+        "legal": 180
+      },
+      "distinct_nonidentity_images": 12,
+      "first_forbidden_child_event": []
+    },
+    "MICRO_8_to_5": {
+      "higher": 8,
+      "lower": 5,
+      "events": 3600,
+      "counts": {
+        "legal": 1548,
+        "identity": 2052
+      },
+      "distinct_nonidentity_images": 24,
+      "first_forbidden_child_event": []
+    },
+    "middle_8_to_5": {
+      "higher": 8,
+      "lower": 5,
+      "events": 2880,
+      "counts": {
+        "identity": 2052,
+        "legal": 828
+      },
+      "distinct_nonidentity_images": 12,
+      "first_forbidden_child_event": []
+    },
+    "MICRO_9_to_5": {
+      "higher": 9,
+      "lower": 5,
+      "events": 25920,
+      "counts": {
+        "legal": 8928,
+        "identity": 16992
+      },
+      "distinct_nonidentity_images": 24,
+      "first_forbidden_child_event": []
+    },
+    "middle_9_to_5": {
+      "higher": 9,
+      "lower": 5,
+      "events": 21600,
+      "counts": {
+        "identity": 16992,
+        "legal": 4608
+      },
+      "distinct_nonidentity_images": 12,
+      "first_forbidden_child_event": []
+    },
+    "MICRO_7_to_6": {
+      "higher": 7,
+      "lower": 6,
+      "events": 576,
+      "counts": {
+        "legal": 468,
+        "identity": 108
+      },
+      "distinct_nonidentity_images": 108,
+      "first_forbidden_child_event": []
+    },
+    "middle_7_to_6": {
+      "higher": 7,
+      "lower": 6,
+      "events": 432,
+      "counts": {
+        "legal": 324,
+        "identity": 108
+      },
+      "distinct_nonidentity_images": 72,
+      "first_forbidden_child_event": []
+    },
+    "MICRO_8_to_6": {
+      "higher": 8,
+      "lower": 6,
+      "events": 3600,
+      "counts": {
+        "legal": 2268,
+        "identity": 1332
+      },
+      "distinct_nonidentity_images": 108,
+      "first_forbidden_child_event": []
+    },
+    "middle_8_to_6": {
+      "higher": 8,
+      "lower": 6,
+      "events": 2880,
+      "counts": {
+        "legal": 1548,
+        "identity": 1332
+      },
+      "distinct_nonidentity_images": 72,
+      "first_forbidden_child_event": []
+    },
+    "MICRO_9_to_6": {
+      "higher": 9,
+      "lower": 6,
+      "events": 25920,
+      "counts": {
+        "legal": 12960,
+        "identity": 12960
+      },
+      "distinct_nonidentity_images": 108,
+      "first_forbidden_child_event": []
+    },
+    "middle_9_to_6": {
+      "higher": 9,
+      "lower": 6,
+      "events": 21600,
+      "counts": {
+        "legal": 8640,
+        "identity": 12960
+      },
+      "distinct_nonidentity_images": 72,
+      "first_forbidden_child_event": []
+    },
+    "MICRO_8_to_7": {
+      "higher": 8,
+      "lower": 7,
+      "events": 3600,
+      "counts": {
+        "legal": 3024,
+        "identity": 576
+      },
+      "distinct_nonidentity_images": 576,
+      "first_forbidden_child_event": []
+    },
+    "middle_8_to_7": {
+      "higher": 8,
+      "lower": 7,
+      "events": 2880,
+      "counts": {
+        "legal": 2304,
+        "identity": 576
+      },
+      "distinct_nonidentity_images": 432,
+      "first_forbidden_child_event": []
+    },
+    "MICRO_9_to_7": {
+      "higher": 9,
+      "lower": 7,
+      "events": 25920,
+      "counts": {
+        "legal": 17712,
+        "identity": 8208
+      },
+      "distinct_nonidentity_images": 576,
+      "first_forbidden_child_event": []
+    },
+    "middle_9_to_7": {
+      "higher": 9,
+      "lower": 7,
+      "events": 21600,
+      "counts": {
+        "legal": 13392,
+        "identity": 8208
+      },
+      "distinct_nonidentity_images": 432,
+      "first_forbidden_child_event": []
+    },
+    "MICRO_9_to_8": {
+      "higher": 9,
+      "lower": 8,
+      "events": 25920,
+      "counts": {
+        "legal": 22320,
+        "identity": 3600
+      },
+      "distinct_nonidentity_images": 3600,
+      "first_forbidden_child_event": []
+    },
+    "middle_9_to_8": {
+      "higher": 9,
+      "lower": 8,
+      "events": 21600,
+      "counts": {
+        "legal": 18000,
+        "identity": 3600
+      },
+      "distinct_nonidentity_images": 2880,
+      "first_forbidden_child_event": []
+    },
+    "Pi_7_to_5": {
+      "higher": 7,
+      "lower": 5,
+      "events": 168,
+      "counts": {
+        "identity": 84,
+        "legal": 84
+      },
+      "distinct_nonidentity_images": 12,
+      "first_forbidden_child_event": []
+    },
+    "Pi_9_to_7": {
+      "higher": 9,
+      "lower": 7,
+      "events": 8160,
+      "counts": {
+        "identity": 2304,
+        "legal": 3216,
+        "forbidden": 2640
+      },
+      "distinct_nonidentity_images": 324,
+      "first_forbidden_child_event": [
+        {
+          "source": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "target": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            6,
+            5,
+            8
+          ],
+          "support": [
+            5,
+            6,
+            7
+          ],
+          "voltage": 0
+        }
+      ]
+    },
+    "Pi_9_to_5": {
+      "higher": 9,
+      "lower": 5,
+      "events": 8160,
+      "counts": {
+        "identity": 5568,
+        "legal": 2592
+      },
+      "distinct_nonidentity_images": 12,
+      "first_forbidden_child_event": []
+    }
+  },
+  "direct_vs_staged_event_checks": {
+    "MICRO": 166896,
+    "middle": 138672
+  },
+  "minimal_odd_Pi_repair": [
+    {
+      "higher": 9,
+      "lower": 7,
+      "original_Pi_events": 168,
+      "projected_distinct_events": 324,
+      "repaired_events": 324,
+      "added_events": 156,
+      "middle_rule_events": 432,
+      "equals_middle_rule": false,
+      "components": 3,
+      "nonzero_orientation_components": 3,
+      "component_sizes": {
+        "24": 3
+      }
+    },
+    {
+      "higher": 7,
+      "lower": 5,
+      "original_Pi_events": 12,
+      "projected_distinct_events": 12,
+      "repaired_events": 12,
+      "added_events": 0,
+      "middle_rule_events": 12,
+      "equals_middle_rule": true,
+      "components": 3,
+      "nonzero_orientation_components": 3,
+      "component_sizes": {
+        "2": 3
+      }
+    }
+  ],
+  "scope": "Exact labelled three-mark carrier; orientation-cover transport only. No quantum amplitudes or physical gauge field inferred."
+}

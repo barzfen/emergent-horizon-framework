@@ -2,6 +2,8 @@
 
 Last consolidated: 2026-10-19 (Australia/Brisbane)
 
+Latest targeted update: 2026-12-16 — comparison transport through growth; see the dated entry below.
+
 ## Programme status
 
 EHF is an exploratory constrained-combinatorial research programme, not an established theory of physics.
@@ -80,3 +82,12 @@ This is a conditional classical access result: markers, their co-transport, the 
 **Status: PROVED results for specified families, finite computation, and conditional coherent models.**
 
 CROSS-39 proves an exact LR3 escape depth for the frozen three-colour family. Later probes test local clocks under protected growth, construct classical apparatus-memory controls, and reproduce a CHSH score of $2\sqrt{2}$ when coherent operations and squared-amplitude readouts are supplied. The growth-phase probes exhibit inequivalent fixed-reference outcomes and show why a single grown cycle cannot supply a stationary reference for all reversal windows. A physical clock, coherent dynamics, and the measurement rule remain open. [Reader’s guide, complete probe sequence and verifiers](research/cbb-binary/GROWTH-CLOCKS-AND-BELL.md)
+
+## Comparison transport through growth — 2026-12-16
+
+**Status: PROVED for the specified three-mark family; COMPUTATIONAL exhaustive checks at sizes 5–9.**
+
+[HOL-07 / GROW-COHERENCE-01](probes/reversals/growth-coherence-15/README.md) reproduces the event-labelled transport baseline, then supplies a middle-preserving LR2/LR3 rule with exactly three components and nonzero natural orientation holonomy in each for all n >= 5. Newest-label deletion preserves its event paths and orientation transport, including direct-versus-staged composition. A separate direct-swap/cover-connectivity implementation verifies the finite results, the retained projected witnesses and 138,672 staged-event checks for this rule.
+
+The stricter canonical-Pi 9→7 obstruction remains: 2,640 directed events fail. The smallest downward enlargement with the original size-9 Pi events fixed adds 156 directed events at size 7, giving three components with nonzero orientation holonomy. This finite repair is smaller than the all-size sufficient rule. The sector label is conserved by design on a supplied labelled carrier; neither a physical gauge theory nor a quantum probability law is inferred. Rule selection remains unresolved. Code, proof and exact results are linked from the probe.
+

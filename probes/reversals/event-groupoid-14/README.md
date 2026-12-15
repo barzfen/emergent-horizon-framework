@@ -108,7 +108,10 @@ Return to OPW3/OPW23 with **Pi treated as a specified chart-dependent rule rathe
 
 ## Background
 
+**Follow-up, 16 December 2026:** [HOL-07 / GROW-COHERENCE-01](../growth-coherence-15/README.md) reproduces this audit, proves a middle-preserving three-sector construction with growth-compatible orientation transport at every size, and computes the smallest downward repair of the finite 9→7→5 Pi family. The middle rule is a specified sufficient construction, not a physical selection principle.
+
 - [Voltage graph definitions, inverse edge rule, and derived coverings (MathWorld)](https://mathworld.wolfram.com/VoltageGraph.html)
 - [EHF-HOL-05](../orientation-holonomy-13/README.md), natural orientation holonomy in stricter OPW systems.
 - [EHF-GROW-LIFT-03](../growth-lift-11/README.md), Pi obstruction to geometry-compatible controller lift.
 - [EHF-CBB-BIN-02](../../../research/cbb-binary/BIN-02-history-audit.md), fixed-birth-order deletion history.
+

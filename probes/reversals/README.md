@@ -82,3 +82,8 @@ For the wider Emergent Horizon Framework and how this series connects to its oth
 ### 14. Track actual reversal events under growth
 
 [EHF-HOL-06 — event-labelled orientation and growth](event-groupoid-14/README.md) retains which LR2/LR3 segment was reversed, resolves parallel orientation-carrying events, and shows exact MICRO-only oriented deletion compatibility. The stricter OPW23 Pi restriction still blocks some projected events. The [amplitude-oriented bridge proposal](../../research/amplitudes/ordering-orientation-bridge-01.md) separates established tail/collinear selection rules from unproved cross-programme analogies.
+
+### 15. Preserve comparison transport and distinct sectors through growth
+
+[EHF-HOL-07 — growth coherence and the middle-label rule](growth-coherence-15/README.md) reproduces the event baseline and supplies a rule with exactly three sectors, nonzero natural orientation holonomy in every sector, and compatible newest-label deletion for all n >= 5. It includes an elementary proof and separate exhaustive checks through n=9, including even sizes and direct-versus-staged projection. The finite minimum repair of the older 9→7→5 Pi family adds 156 directed events at size 7 and also yields three sectors; it is smaller than the sufficient all-size rule. The chosen middle-label conservation and labelled carrier remain inputs, and rule selection remains open.
+
