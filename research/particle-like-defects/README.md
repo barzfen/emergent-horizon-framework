@@ -4,6 +4,8 @@
 
 The fixed-ring watcher work is paused after [Probe 35](PROBE-35.md): compact motion is possible, but the benchmark did not find reliable repetition.
 
+**New fixed-ring control:** [Can a moving defect carry charge?](CHARGE-TRANSPORT-01.md) The binary traveller is neutral; a separate three-colour neutral pair has a legal circuit, but a charged translation control fails.
+
 **Animations:** [Download all 22 clips from the GitHub release](https://github.com/barzfen/emergent-horizon-framework/releases/tag/particle-defect-animations-v1). Each clip is also linked from its corresponding probe.
 
 ## Working question
