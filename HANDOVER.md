@@ -1,10 +1,12 @@
 # EHF research handover
 
-Last updated 16 December 2026 (Australia/Brisbane).
+Last updated 19 December 2026 (Australia/Brisbane).
 
 Start here when returning to EHF or handing the research to someone else. The [main index](README.md#full-research-index) locates individual notes, the [status page](STATUS.md) records the wider programme assessment, and the [roadmap](ROADMAP.md) describes its longer-term goals.
 
 ## Current focus
+
+**Charge-transport addendum.** [Fixed-ring charge control](research/particle-like-defects/CHARGE-TRANSPORT-01.md): the replayed binary kink has zero signed excess. The three-colour neutral pair can travel, while a selected charged shift is ruled out by the conserved first moment. This does not reopen the fixed-ring watcher or identify electric charge.
 
 **Records in growing systems.** The Wheeler run-growth law resolves the open long-time question in Julstce. In the reference experiment, an observer who sees only the sequence of inserted colours has a 50% chance of identifying which detector acted first. An observer who sees only the final unmarked ring has a 62.64% chance after 32 insertions, converging to about **58.3%**. The [proof and reproduction commands](#a-result-linking-wheeler-and-julstce) are below.
 
