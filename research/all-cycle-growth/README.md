@@ -2,6 +2,8 @@
 
 **Status:** Exact graph-theoretic obstruction with a finite reconstruction and a matched control. Classical toy model only.
 
+**Follow-up:** [ACG-02](ACG-02.md) keeps each cycle in a separate copy and shows that the 288 two-round labelled histories still produce one unlabelled graph at size 24.
+
 ## Source and reconstruction
 
 This EHF side probe audits Path A in the Google AI-assisted draft *Combinatorial Genesis: A Deterministic Pre-Spacetime Graph System*, supplied by Barz. No original simulator was supplied; the verifier reconstructs the following explicit reading of the draft from the three-node seed. It does not assume a simple-graph loop of length one or two.
