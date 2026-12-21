@@ -3,7 +3,7 @@
 Topic-oriented working notes belong here. Current/high-value themes include:
 
 - spectral transport and scaling;
-- growth and changing state spaces;
+- growth and changing state spaces, including [All-Cycle Growth](all-cycle-growth/README.md), a control for symmetric graph updates;
 - recursion, observers, and records;
 - emergent/internal time;
 - substrate independence;
