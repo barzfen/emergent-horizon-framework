@@ -22,6 +22,8 @@ Start here when returning to EHF or handing the research to someone else. The [m
 
 [ACG-02](research/all-cycle-growth/ACG-02.md) grew each cycle in a separate copy: 6 then 48 choices per parent collapsed to one unlabelled child per size, through 24 vertices. All 288 two-round histories were checked with explicit isomorphisms. Next, look for a structural recurrence or the first inequivalent cycle orbit rather than treating symmetry as universal.
 
+[ACG-03](research/all-cycle-growth/ACG-03.md) resolves that question for this rule and seed: at every size the newest half is independent and each has a clique neighbourhood. Every spanning tour produces the same pair of newborns per newest vertex, independently of its choice of cycle. Checked all 3,072 tours at size 24. A different seed or attachment rule is required to look for a route-dependent graph outcome here.
+
 ## Parallel research thread: comparison transport through growth
 
 **16 December 2026 — bounded investigation complete.** [HOL-07 / GROW-COHERENCE-01](probes/reversals/growth-coherence-15/README.md) reproduces [EVENT-01](probes/reversals/event-groupoid-14/README.md), then constructs a growth-compatible event rule that preserves the middle label of the three-mark run. It has exactly three sectors and nonzero natural orientation holonomy in each at every size n >= 5, with an elementary proof and exhaustive, separately implemented checks at sizes 5–9. All 138,672 direct-versus-staged event projection checks pass for the middle rule; all retained nonzero witnesses remain nonzero on projection to each smaller tested size.
