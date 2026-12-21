@@ -1,6 +1,6 @@
 # EHF research handover
 
-Last updated 16 December 2026 (Australia/Brisbane).
+Last updated 21 December 2026 (Australia/Brisbane).
 
 Start here when returning to EHF or handing the research to someone else. The [main index](README.md#full-research-index) locates individual notes, the [status page](STATUS.md) records the wider programme assessment, and the [roadmap](ROADMAP.md) describes its longer-term goals.
 
@@ -15,6 +15,10 @@ Start here when returning to EHF or handing the research to someone else. The [m
 **Where the physics connection stands.** The memory theorem concerns classical growth under an explicit sampling rule. The signed reversal probes demonstrate interference in a supplied coherent walk. Connecting either result to physical dynamics requires a derivation of the preparation, moves and readout in a specified physical system. The higher-multiplicity collinear colour result is a separate physics-facing thread with an open attribution question.
 
 **Keep this page current.** When a result changes, update its evidence level, link the proof or reproduction, record the next unresolved check and update the date above. Put individual run logs in the relevant probe.
+
+## All-Cycle Growth side series
+
+[ACG-01](research/all-cycle-growth/README.md) reconstructs a deterministic all-cycle update from the triangle and compares it with growth on one active cycle. With one newborn per eligible edge and no links between newborns, growing the union of multiple undirected Hamiltonian cycles destroys the spanning-cycle invariant in one update. The checked Step 2 control retains a spanning cycle. Do not extend the all-cycle run without a different rule or the source simulator’s edge lists.
 
 ## Parallel research thread: comparison transport through growth
 
