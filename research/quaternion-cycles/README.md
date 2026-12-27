@@ -6,7 +6,7 @@ Working EHF research. The probes below are mathematical toy models or conditione
 
 - [QCYC-01](QCYC-01.md): quaternion Hamiltonian tours and the inverse-edge control; [verifier](verify-qcyc-01.cjs).
 - [Illustrated compendium, QCYC-01–22 (PDF)](QCYC-01-to-22-compendium.pdf).
-- [Animation inventory](ANIMATIONS.md) (clips packaged separately for release, rather than embedded in Git history).
+- [Animation inventory](ANIMATIONS.md) ([42 published MP4s and combined ZIP](https://github.com/barzfen/emergent-horizon-framework/releases/tag/quaternion-cycle-bridge-animations-v1), rather than embedded in Git history).
 - Download the archive for each probe and extract it into a fresh directory before executing the commands in the research note. Archives retain code and inputs, including dependencies from earlier experiments. Use the checksums in [SHA256SUMS](SHA256SUMS) to verify downloads.
 
 | Probe | Research note | Exact reproduction archive |
