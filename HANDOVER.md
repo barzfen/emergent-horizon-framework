@@ -1,6 +1,6 @@
 # EHF research handover
 
-Last updated 16 December 2026 (Australia/Brisbane).
+Last updated 27 December 2026 (Australia/Brisbane).
 
 Start here when returning to EHF or handing the research to someone else. The [main index](README.md#full-research-index) locates individual notes, the [status page](STATUS.md) records the wider programme assessment, and the [roadmap](ROADMAP.md) describes its longer-term goals.
 
@@ -15,6 +15,12 @@ Start here when returning to EHF or handing the research to someone else. The [m
 **Where the physics connection stands.** The memory theorem concerns classical growth under an explicit sampling rule. The signed reversal probes demonstrate interference in a supplied coherent walk. Connecting either result to physical dynamics requires a derivation of the preparation, moves and readout in a specified physical system. The higher-multiplicity collinear colour result is a separate physics-facing thread with an open attribution question.
 
 **Keep this page current.** When a result changes, update its evidence level, link the proof or reproduction, record the next unresolved check and update the date above. Put individual run logs in the relevant probe.
+
+## Parallel research thread: quaternion cycles and structural identity
+
+**27 December 2026 — BRIDGE-24.** [Complete research index](research/quaternion-cycles/README.md) includes QCYC-01–22, BIQ-01, BRIDGE-01–24 and the cold-case/independent audit. In selected finite graph models, exact Q8 operations can remain present within order-16 or order-32 expansions during genuine nonisomorphic support handoffs. BRIDGE-23 retains a starting chord/equality reference; BRIDGE-24 instead reads eligible turn sectors from a fixed prepared receiver via a full-rank signed interface. Across 112 runs and 3,200 edits, all 134 receiver-guided rest triggers match original Q8; 113 have changed source shape. Fresh re-embedded cohort: 51 strict cycles vs 7 with stored template; 10/48 consecutive strict-cycle runs and 45/48 full core continuity. This tests graph-side reference and recovery, not native unconditioned dynamics or particles.
+
+**Next:** allow the receiver to evolve; compare fixed, reciprocal and decoupled reference controls. Check whether agreement preserves original identity or allows shared drift into a different algebra. Maintain the distinction between group closure, directly selected turns, full signed comparisons, genuine nonisomorphic handoff, and exact source shape.
 
 ## Parallel research thread: comparison transport through growth
 

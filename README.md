@@ -30,6 +30,7 @@ For individual notes and proofs, jump to the [full research index](#full-researc
 | Topic | Entry points |
 | --- | --- |
 | **Hamiltonian cycles and admissible comparisons** | [HC studies](research/hamiltonian-cycle/README.md) investigate which partial routes can share a search state, with an exact attachment rule and a minimal counterexample to a degree-based comparison. |
+| **Quaternion cycles and graph-side algebraic transport** | [QCYC / BIQ / BRIDGE research log](research/quaternion-cycles/README.md): finite group selectors, travel, recipient comparison and recovery. The latest probe restores Q8 without a stored source-shape reference in a prepared coupled graph. |
 | **Reversal rules, transport, and holonomy** | [Reversal series](probes/reversals/README.md) · [All-length MICRO connectivity](probes/reversals/all-length-01/README.md) · [Rare reversal channels](probes/reversals/rare-channel-02/README.md) · [Orientation holonomy](probes/reversals/orientation-holonomy-13/README.md) · [Reversal event groupoid](probes/reversals/event-groupoid-14/README.md) · [Growth-compatible transport and three sectors](probes/reversals/growth-coherence-15/README.md). The last probe proves an all-size result for its specified three-mark rule and gives an exact finite repair of the older Pi obstruction. |
 | **Dimensions and geometry of reversal graphs** | [DIM-01–09](probes/dimensions) · [Graph distance and return probabilities](probes/dimensions/ehf-dim-01/README.md) · [Permutahedral-product chamber theorem](probes/dimensions/ehf-dim-09/README.md). The theorem describes a specified ordered parity chamber. Spectral and physical dimension are separate questions. |
 | **Signed-graph reconstruction** | [SIGN-01–03](research/signed-graph-reconstruction/README.md) tests which sector, orientation and directional insertion information can be recovered from reversal data. |
@@ -71,7 +72,7 @@ Original code is available under MIT. Original research notes, documentation and
 
 Every Markdown note, retained PDF and Lean proof file on the default branch is indexed below. The [code](code/README.md) and [data](data/README.md) guides cover supporting files.
 
-[Project guides and foundations](#project-guides-and-foundations) · [Formal results and Lean proofs](#formal-results-and-lean-proofs) · [Hamiltonian cycles and binary/three-colour growth](#hamiltonian-cycles-and-binarythree-colour-growth) · [Wheeler growth, entropy, and reproduction](#wheeler-growth-entropy-and-reproduction) · [MICRO growth, observers, and Julstce](#micro-growth-observers-and-julstce) · [Reversal rules, winding, and holonomy](#reversal-rules-winding-and-holonomy) · [Particle-like defects](#particle-like-defects) · [Dimensions and geometry](#dimensions-and-geometry) · [Quantum comparisons and signed graphs](#quantum-comparisons-and-signed-graphs) · [Amplitudes, ordering, and collinear colour](#amplitudes-ordering-and-collinear-colour) · [Collatz](#collatz) · [Wieferich primes and modular cycles](#wieferich-primes-and-modular-cycles) · [Source documents, related work, and archives](#source-documents-related-work-and-archives) · [Recovered sources and MICRO–OPW](#recovered-sources-and-microopw)
+[Project guides and foundations](#project-guides-and-foundations) · [Formal results and Lean proofs](#formal-results-and-lean-proofs) · [Hamiltonian cycles and binary/three-colour growth](#hamiltonian-cycles-and-binarythree-colour-growth) · [Wheeler growth, entropy, and reproduction](#wheeler-growth-entropy-and-reproduction) · [MICRO growth, observers, and Julstce](#micro-growth-observers-and-julstce) · [Reversal rules, winding, and holonomy](#reversal-rules-winding-and-holonomy) · [Particle-like defects](#particle-like-defects) · [Quaternion cycles and algebraic transport](#quaternion-cycles-and-algebraic-transport) · [Dimensions and geometry](#dimensions-and-geometry) · [Quantum comparisons and signed graphs](#quantum-comparisons-and-signed-graphs) · [Amplitudes, ordering, and collinear colour](#amplitudes-ordering-and-collinear-colour) · [Collatz](#collatz) · [Wieferich primes and modular cycles](#wieferich-primes-and-modular-cycles) · [Source documents, related work, and archives](#source-documents-related-work-and-archives) · [Recovered sources and MICRO–OPW](#recovered-sources-and-microopw)
 
 ### Project guides and foundations
 
@@ -445,6 +446,10 @@ Every Markdown note, retained PDF and Lean proof file on the default branch is i
 ### Particle-like defects
 
 - [Research log and proposed probe](research/particle-like-defects/README.md): test whether a locally readable boundary stays localised and moves through growth. QED and QCD are comparisons, not identifications.
+
+### Quaternion cycles and algebraic transport
+
+- [Full research index: QCYC-01–22, BIQ-01, BRIDGE-01–24, cold case and independent persistence audit](research/quaternion-cycles/README.md). Includes exact notes, code/data archives, illustrations and negative results.
 
 ### Dimensions and geometry
 

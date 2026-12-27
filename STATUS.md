@@ -2,7 +2,7 @@
 
 Last consolidated: 2026-10-19 (Australia/Brisbane)
 
-Latest targeted update: 2026-12-16 — comparison transport through growth; see the dated entry below.
+Latest targeted update: 2026-12-27 — quaternion cycles and receiver-guided graph transport; see the dated entry below.
 
 ## Programme status
 
@@ -91,3 +91,8 @@ CROSS-39 proves an exact LR3 escape depth for the frozen three-colour family. La
 
 The stricter canonical-Pi 9→7 obstruction remains: 2,640 directed events fail. The smallest downward enlargement with the original size-9 Pi events fixed adds 156 directed events at size 7, giving three components with nonzero orientation holonomy. This finite repair is smaller than the all-size sufficient rule. The sector label is conserved by design on a supplied labelled carrier; neither a physical gauge theory nor a quantum probability law is inferred. Rule selection remains unresolved. Code, proof and exact results are linked from the probe.
 
+
+
+## Quaternion cycle and receiver-guided transport — 2026-12-27
+
+**Status: EXACT FINITE EXAMPLES + CONDITIONED COMPUTATIONAL EXPERIMENTS.** [Research log and reproducibility archives](research/quaternion-cycles/README.md). BRIDGE-24 replaces an initial source shape template with comparison of graph-permitted inverse-turn sectors to a fixed, prepared receiver. All 134 receiver-guided recovery triggers recover original Q8; 113 have changed initial-shape signature. In re-embedded roots the strict cycle count rises from 7 to 51; 10 of 48 runs exhibit consecutive strict cycles. The shared centre, fixed full-rank interface, protected receiver and candidate selection are supplied conditions. No physical particle, spin, field, spacetime or quantum claim is established. The open question is reciprocal, evolving comparison without a protected reference.
