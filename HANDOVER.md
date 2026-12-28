@@ -1,6 +1,6 @@
 # EHF research handover
 
-Last updated 27 December 2026 (Australia/Brisbane).
+Last updated 28 December 2026 (Australia/Brisbane).
 
 Start here when returning to EHF or handing the research to someone else. The [main index](README.md#full-research-index) locates individual notes, the [status page](STATUS.md) records the wider programme assessment, and the [roadmap](ROADMAP.md) describes its longer-term goals.
 
@@ -17,6 +17,17 @@ Start here when returning to EHF or handing the research to someone else. The [m
 **Keep this page current.** When a result changes, update its evidence level, link the proof or reproduction, record the next unresolved check and update the date above. Put individual run logs in the relevant probe.
 
 ## Parallel research thread: quaternion cycles and structural identity
+
+**28 December 2026 — BRIDGE-42 / OCT-10 checkpoint.** [Full quaternion/BRIDGE index](research/quaternion-cycles/README.md), [OCT series](research/octonion-frames/README.md), [ladder audit](research/algebra-ladder/README.md), and [animation inventory](research/quaternion-cycles/ANIMATIONS.md).
+
+- BRIDGE-25–32 separates agreement from historical identity; a mirror Q8 switch has repeatable prepared components. Structural mobility cost, the three-equal local switching gate, and late-born Q8 growth under conditioned extensions are not particle mass or native spontaneous motion.
+- BRIDGE-33–41 distinguishes raw carrier availability from selection and comparison. Equal static graphs can hide different histories; references may drift together; receipts can prevent confident false identity and be reused, but a freshness marker can itself be legally falsified.
+- BRIDGE-42: ClaudeAI identifies mirror-twin errors. Orientability is graph-readable in the supplied ten-vertex neighbourhood but a new canonical chart is not an invariant across changed graphs. Joint relative comparison succeeds on 4,928 prepared single-source edits retaining the raw turn. Across 4,796 legal two-edit paths, 23 endpoint-only matches are wrong; four had both consecutive comparisons correct. Exact witness best true-action cost 8 vs best mirror 6. [Corrected note and archive](research/quaternion-cycles/BRIDGE-42/EHF_BRIDGE_42_Research_Note.md).
+- OCT-01–10: seven compatible axes and opposite multiplication at a chosen reference; loop closure can read a record but coherent repair is needed for truth. Many genuine handoffs require an incomplete (no-frame) intermediate; six inherited sectors can survive; a temporary edge loan can maintain the comparison path under prepared rules. No physical particle, virtual particle, spin, field or chirality identification is established.
+
+**Next:** BRIDGE-43 observation-window sweep at one to four legal edits using matched histories and intermediate graphs. Report the best mirror-family cost minus best true-action cost after ranking, other competitors, and outcomes. Check whether a graph-local reference or receipt can prevent missed-event ambiguity. BRIDGE-41 commit coupling remains an open separate objective; keep independent root families and oracle vs graph native distinctions explicit. Do not erase negative results or assume a fixed canonical ruler has dynamical invariance.
+
+**Prior checkpoint:**
 
 **27 December 2026 — BRIDGE-24.** [Complete research index](research/quaternion-cycles/README.md) includes QCYC-01–22, BIQ-01, BRIDGE-01–24 and the cold-case/independent audit. In selected finite graph models, exact Q8 operations can remain present within order-16 or order-32 expansions during genuine nonisomorphic support handoffs. BRIDGE-23 retains a starting chord/equality reference; BRIDGE-24 instead reads eligible turn sectors from a fixed prepared receiver via a full-rank signed interface. Across 112 runs and 3,200 edits, all 134 receiver-guided rest triggers match original Q8; 113 have changed source shape. Fresh re-embedded cohort: 51 strict cycles vs 7 with stored template; 10/48 consecutive strict-cycle runs and 45/48 full core continuity. This tests graph-side reference and recovery, not native unconditioned dynamics or particles.
 

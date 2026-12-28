@@ -43,3 +43,5 @@ Working notes may be speculative, but each document should label its evidence st
 - [AMP foundation sources](amplitudes/foundation/README.md) — original implementations referenced by the existing nine-point note, with partial retained run outputs.
 - [OPW–AMP bridge / XBR](opw-amp-bridge/README.md) — common growth, operator obstructions and representation/holonomy results.
 - [Consolidation provenance and validation](consolidation-2026-11-02/README.md) — byte preservation, available checks and explicit gaps.
+
+[Quaternion cycles and BRIDGE-01–42](quaternion-cycles/README.md), [octonion frames OCT-01–10](octonion-frames/README.md), and [algebra ladder audit](algebra-ladder/README.md) examine conditioned finite algebraic transport, orientation and relational records. No physical particle or field claims are established.

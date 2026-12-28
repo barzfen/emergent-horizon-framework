@@ -6,7 +6,7 @@ Working EHF research. The probes below are mathematical toy models or conditione
 
 - [QCYC-01](QCYC-01.md): quaternion Hamiltonian tours and the inverse-edge control; [verifier](verify-qcyc-01.cjs).
 - [Illustrated compendium, QCYC-01–22 (PDF)](QCYC-01-to-22-compendium.pdf).
-- [Animation inventory](ANIMATIONS.md) ([42 published MP4s and combined ZIP](https://github.com/barzfen/emergent-horizon-framework/releases/tag/quaternion-cycle-bridge-animations-v1), rather than embedded in Git history).
+- [Animation inventory](ANIMATIONS.md) ([42 earlier published MP4s and combined ZIP](https://github.com/barzfen/emergent-horizon-framework/releases/tag/quaternion-cycle-bridge-animations-v1), rather than embedded in Git history). Additional clips: see the new [checkpoint media branch](https://github.com/barzfen/emergent-horizon-framework/tree/media/bridge42-oct10-animations-20261228).
 - Download the archive for each probe and extract it into a fresh directory before executing the commands in the research note. Archives retain code and inputs, including dependencies from earlier experiments. Use the checksums in [SHA256SUMS](SHA256SUMS) to verify downloads.
 
 | Probe | Research note | Exact reproduction archive |
@@ -60,6 +60,37 @@ Working EHF research. The probes below are mathematical toy models or conditione
 | COLD-CASE-01 | [Note](COLD-CASE-01/EHF_COLD_CASE_01_Research_Note.md) | [Code and data](COLD-CASE-01/EHF_COLD_CASE_01_Reproducible.zip) |
 | MUSE-AUDIT | [Note](MUSE-AUDIT/EHF_MUSE_Local_Persistence_Audit.md) | [Code and data](MUSE-AUDIT/EHF_MUSE_Local_Persistence_Audit.zip) |
 
+## BRIDGE-25–42 and side probes
+
+| Probe | Research note | Exact reproduction archive |
+| --- | --- | --- |
+| BRIDGE-25 | [Agreement is not identity](BRIDGE-25/EHF_BRIDGE_25_Research_Note.md) | [Code and data](BRIDGE-25/EHF_BRIDGE_25_Reproducible.zip) |
+| BRIDGE-26 | [A reversible switch between two quaternion actions](BRIDGE-26/EHF_BRIDGE_26_Research_Note.md) | [Code and data](BRIDGE-26/EHF_BRIDGE_26_Reproducible.zip) |
+| BRIDGE-27 | [Transport the closed quaternion switching mechanism](BRIDGE-27/EHF_BRIDGE_27_Research_Note.md) | [Code and data](BRIDGE-27/EHF_BRIDGE_27_Reproducible.zip) |
+| BRIDGE-28 | [The cost of moving, and the cost of keeping the mechanism](BRIDGE-28/EHF_BRIDGE_28_Research_Note.md) | [Code and data](BRIDGE-28/EHF_BRIDGE_28_Reproducible.zip) |
+| BRIDGE-29 | [The three-equal switching-context gate](BRIDGE-29/EHF_BRIDGE_29_Research_Note.md) | [Code and data](BRIDGE-29/EHF_BRIDGE_29_Reproducible.zip) |
+| BRIDGE-30 | [The core can emerge late and survive surrounding growth](BRIDGE-30/EHF_BRIDGE_30_Research_Note.md) | [Code and data](BRIDGE-30/EHF_BRIDGE_30_Reproducible.zip) |
+| BRIDGE-31 | [Growth without universal exterior vertices](BRIDGE-31/EHF_BRIDGE_31_Research_Note.md) | [Code and data](BRIDGE-31/EHF_BRIDGE_31_Reproducible.zip) |
+| BRIDGE-32 | [The cost of moving an isolated quaternion source](BRIDGE-32/EHF_BRIDGE_32_Research_Note.md) | [Code and data](BRIDGE-32/EHF_BRIDGE_32_Reproducible.zip) |
+| BRIDGE-33 | [The unselected carrier](BRIDGE-33/EHF_BRIDGE_33_Research_Note.md) | [Code and data](BRIDGE-33/EHF_BRIDGE_33_Reproducible.zip) |
+| BRIDGE-34 | [Selection stability versus environment density](BRIDGE-34/EHF_BRIDGE_34_Research_Note.md) | [Code and data](BRIDGE-34/EHF_BRIDGE_34_Reproducible.zip) |
+| BRIDGE-35 | [Can the receiver tell that the unselected carrier survives?](BRIDGE-35/EHF_BRIDGE_35_Research_Note.md) | [Code and data](BRIDGE-35/EHF_BRIDGE_35_Reproducible.zip) |
+| BRIDGE-36 | [A closed loop can detect change without identifying the carrier](BRIDGE-36/EHF_BRIDGE_36_Research_Note.md) | [Code and data](BRIDGE-36/EHF_BRIDGE_36_Reproducible.zip) |
+| BRIDGE-37 | [A relational reference can restore identity, but the reference can drift](BRIDGE-37/EHF_BRIDGE_37_Research_Note.md) | [Code and data](BRIDGE-37/EHF_BRIDGE_37_Reproducible.zip) |
+| BRIDGE-38 | [Redundant references improve identity tracking, but closed agreement can still be false](BRIDGE-38/EHF_BRIDGE_38_Research_Note.md) | [Code and data](BRIDGE-38/EHF_BRIDGE_38_Reproducible.zip) |
+| BRIDGE-39 | [A graph-local transition receipt prevents confident identity drift](BRIDGE-39/EHF_BRIDGE_39_Research_Note.md) | [Code and data](BRIDGE-39/EHF_BRIDGE_39_Reproducible.zip) |
+| BRIDGE-40 | [Reusing bounded transition memory](BRIDGE-40/EHF_BRIDGE_40_Research_Note.md) | [Code and data](BRIDGE-40/EHF_BRIDGE_40_Reproducible.zip) |
+| BRIDGE-41 | [The graph can mark which receipt is fresh](BRIDGE-41/EHF_BRIDGE_41_Research_Note.md) | [Code and data](BRIDGE-41/EHF_BRIDGE_41_Reproducible.zip) |
+| BRIDGE-42 | [The mirror twin: graph orientability and transport of the reference](BRIDGE-42/EHF_BRIDGE_42_Research_Note.md) | [Code and data](BRIDGE-42/EHF_BRIDGE_42_Reproducible.zip) |
+| BRIDGE-RATIO-01 | [Ratios that follow from the graph](BRIDGE-RATIO-01/EHF_BRIDGE_RATIO_01_Research_Note.md) | [Code and data](BRIDGE-RATIO-01/EHF_BRIDGE_RATIO_01_Reproducible.zip) |
+| BRIDGE-THREE-01 | [Why does three keep appearing?](BRIDGE-THREE-01/EHF_BRIDGE_THREE_01_Research_Note.md) | [Code and data](BRIDGE-THREE-01/EHF_BRIDGE_THREE_01_Reproducible.zip) |
+
 ## Current result and next question
+
+**28 December 2026 — BRIDGE-42.** Graph orientability and historical identity are different. A supplied opposite-pair support may have no reflection symmetry in its ten-vertex neighbourhood while its eight-vertex carrier is ambiguous. A static canonical ruler can shift after an edit; it is not an invariant handedness across graph changes. In 4,928 prepared source-only edits retaining the original raw turn, joint relative source-and-crossing comparison is correct every time. Across 4,796 legal two-edit paths, skipping the middle comparison gives 23 unique wrong results; four of those had both consecutive comparisons correct. ClaudeAI's independent review and reproduction code are credited in BRIDGE-42. The best true-action cost is 8 and the best mirror 6 in the exact witness. These are correlated finite cohorts, not physical chirality. Next: observation-window sweep (one through four ordinary edits), score true-vs-mirror margin after matching, and check whether graph-native receipts or reference structure protect identity.
+
+**Related series:** [octonion frames (OCT-01–10)](../octonion-frames/README.md) and [algebra ladder](../algebra-ladder/README.md). [Animation inventory](ANIMATIONS.md).
+
+## Previous checkpoint (BRIDGE-24)
 
 BRIDGE-24 replaces the stored source-shape template with comparisons to a fixed, prepared receiver graph. Across 112 runs and 3,200 edits, 134/134 receiver-guided recovery triggers reproduce the original Q8. Of these, 113 have a different starting-shape signature. In the 48 re-embedded runs, strict complete cycles increase from 7 to 51 and consecutive strict-cycle runs from 0 to 10. No autonomous particle claim follows. The next test is whether the identity survives when the receiver is also allowed to evolve. See [BRIDGE-24](BRIDGE-24/EHF_BRIDGE_24_Research_Note.md) and [the top-level handover](../../HANDOVER.md).
