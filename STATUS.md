@@ -2,7 +2,7 @@
 
 Last consolidated: 2026-10-19 (Australia/Brisbane)
 
-Latest targeted update: 2026-12-27 — quaternion cycles and receiver-guided graph transport; see the dated entry below.
+Latest targeted update: 2026-12-28 — graph-relative identity, octonion frames and bounded memory; see the dated entries below.
 
 ## Programme status
 
@@ -96,3 +96,9 @@ The stricter canonical-Pi 9→7 obstruction remains: 2,640 directed events fail.
 ## Quaternion cycle and receiver-guided transport — 2026-12-27
 
 **Status: EXACT FINITE EXAMPLES + CONDITIONED COMPUTATIONAL EXPERIMENTS.** [Research log and reproducibility archives](research/quaternion-cycles/README.md). BRIDGE-24 replaces an initial source shape template with comparison of graph-permitted inverse-turn sectors to a fixed, prepared receiver. All 134 receiver-guided recovery triggers recover original Q8; 113 have changed initial-shape signature. In re-embedded roots the strict cycle count rises from 7 to 51; 10 of 48 runs exhibit consecutive strict cycles. The shared centre, fixed full-rank interface, protected receiver and candidate selection are supplied conditions. No physical particle, spin, field, spacetime or quantum claim is established. The open question is reciprocal, evolving comparison without a protected reference.
+
+## Graph-relative identity and octonion frames — 2026-12-28
+
+**Status: EXACT FINITE WITNESSES + CONDITIONED COMPUTATIONAL EXPERIMENTS.** [BRIDGE-25–42](research/quaternion-cycles/README.md), [OCT-01–10](research/octonion-frames/README.md), [algebra-ladder audit](research/algebra-ladder/README.md).
+
+The latest relative comparison recovers all 4,928 prepared single-source-edit raw-carrier survivors; 23 of 4,796 legal two-edit endpoint comparisons are wrong, including four whose two individual comparisons are correct. The same raw turn persists in the exact witness. This establishes an observation-window failure for this graph matcher, not physical particle identity or chirality. OCT no-frame transport and graph-readable history rely on supplied comparison/centre and guided edits. The next test is an observation-window sweep and cost-margin census. Existing switch-rate mass-ratio preregistration and null result are preserved unchanged.

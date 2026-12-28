@@ -30,7 +30,7 @@ For individual notes and proofs, jump to the [full research index](#full-researc
 | Topic | Entry points |
 | --- | --- |
 | **Hamiltonian cycles and admissible comparisons** | [HC studies](research/hamiltonian-cycle/README.md) investigate which partial routes can share a search state, with an exact attachment rule and a minimal counterexample to a degree-based comparison. |
-| **Quaternion cycles and graph-side algebraic transport** | [QCYC / BIQ / BRIDGE research log](research/quaternion-cycles/README.md): finite group selectors, travel, recipient comparison and recovery. The latest probe restores Q8 without a stored source-shape reference in a prepared coupled graph. |
+| **Quaternion cycles and graph-side algebraic transport** | [QCYC / BIQ / BRIDGE research log](research/quaternion-cycles/README.md): finite group selectors, travel, recipient comparison and recovery. Latest BRIDGE-42 compares identity across successive graphs and shows that missing an intermediate observation can create a mirror-twin error. |
 | **Reversal rules, transport, and holonomy** | [Reversal series](probes/reversals/README.md) · [All-length MICRO connectivity](probes/reversals/all-length-01/README.md) · [Rare reversal channels](probes/reversals/rare-channel-02/README.md) · [Orientation holonomy](probes/reversals/orientation-holonomy-13/README.md) · [Reversal event groupoid](probes/reversals/event-groupoid-14/README.md) · [Growth-compatible transport and three sectors](probes/reversals/growth-coherence-15/README.md). The last probe proves an all-size result for its specified three-mark rule and gives an exact finite repair of the older Pi obstruction. |
 | **Dimensions and geometry of reversal graphs** | [DIM-01–09](probes/dimensions) · [Graph distance and return probabilities](probes/dimensions/ehf-dim-01/README.md) · [Permutahedral-product chamber theorem](probes/dimensions/ehf-dim-09/README.md). The theorem describes a specified ordered parity chamber. Spectral and physical dimension are separate questions. |
 | **Signed-graph reconstruction** | [SIGN-01–03](research/signed-graph-reconstruction/README.md) tests which sector, orientation and directional insertion information can be recovered from reversal data. |
@@ -449,7 +449,10 @@ Every Markdown note, retained PDF and Lean proof file on the default branch is i
 
 ### Quaternion cycles and algebraic transport
 
-- [Full research index: QCYC-01–22, BIQ-01, BRIDGE-01–24, cold case and independent persistence audit](research/quaternion-cycles/README.md). Includes exact notes, code/data archives, illustrations and negative results.
+- [Full research index: QCYC-01–22, BIQ-01, BRIDGE-01–42, side probes, cold case and independent persistence audit](research/quaternion-cycles/README.md). Includes exact notes, code/data archives, illustrations and negative results.
+- [Octonion-frame research: OCT-01–10](research/octonion-frames/README.md): seven-axis frames, switching, comparison records and no-frame handoffs.
+- [Algebra-ladder audit](research/algebra-ladder/README.md): sector counts, comparator limits and sedenion obstruction in the tested representation.
+- [Animation inventory and release clips](research/quaternion-cycles/ANIMATIONS.md).
 
 ### Dimensions and geometry
 
